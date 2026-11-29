@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mechatro PSIRT · Mechatro PSIRT</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><a class="skip" href="#content">본문으로 이동</a><header><a class="brand" href="index.html"><b>M</b> Mechatro <strong>PSIRT</strong></a><span class="header-label">문서 라이브러리</span><button id="menu" aria-expanded="false" aria-controls="navigation">문서 목록</button></header>
+<div class="layout"><aside id="navigation"><label for="search">문서 검색</label><input id="search" type="search" placeholder="제목 또는 내용 검색" autocomplete="off"><div id="results" aria-live="polite"></div><nav><details open><summary>소개</summary><a  href="README.html">Mechatro PSIRT</a><a aria-current=page href="README_ko.html">Mechatro PSIRT</a></details><details open><summary>공통 정책과 운영</summary><a  href="docs/common/PSIRT-Operating-Procedure-v0.5_ko.html">PSIRT 운영 절차서</a><a  href="docs/common/PSIRT-RACI-Explanation_ko.html">PSIRT RACI 설명 자료</a><a  href="docs/common/classification-policy_ko.html">PSIRT 분류 정책</a><a  href="docs/common/evidence-management_ko.html">PSIRT 증적 관리</a><a  href="docs/common/psirt-policy_ko.html">PSIRT 정책</a><a  href="docs/common/retention-policy_ko.html">PSIRT 보존 정책</a><a  href="docs/common/role-based-action-guide_ko.html">PSIRT 역할별 단계별 행동 지침</a><a  href="docs/common/roles-and-raci_ko.html">PSIRT Roles and RACI</a></details><details open><summary>단계별 수행 지침</summary><a  href="docs/01-intake-triage/README_ko.html">1단계 — 접수·분류</a><a  href="docs/01-intake-triage/intake-deliverables-guide_ko.html">1단계 기록 지침 — 접수·분류</a><a  href="docs/02-analysis/README_ko.html">2단계 — 분석</a><a  href="docs/02-analysis/analysis-deliverables-guide_ko.html">2단계 기록 지침 — 분석</a><a  href="docs/03-decision/README_ko.html">3단계 — 판단</a><a  href="docs/03-decision/decision-deliverables-guide_ko.html">3단계 기록 지침 — 판단</a><a  href="docs/04-remediation/README_ko.html">4단계 — 수정·완화</a><a  href="docs/04-remediation/remediation-deliverables-guide_ko.html">4단계 기록 지침 — 수정·완화</a><a  href="docs/05-verification/README_ko.html">5단계 — 검증</a><a  href="docs/05-verification/verification-deliverables-guide_ko.html">5단계 기록 지침 — 검증</a><a  href="docs/06-notification/README_ko.html">6단계 — 통지</a><a  href="docs/06-notification/notification-deliverables-guide_ko.html">6단계 기록 지침 — 통지</a><a  href="docs/07-closure/README_ko.html">7단계 — 종결</a><a  href="docs/07-closure/closure-deliverables-guide_ko.html">7단계 기록 지침 — 종결</a><a  href="docs/README_ko.html">PSIRT 단계별 문서 안내</a></details><details open><summary>CRA Fast Track</summary><a  href="docs/cra-fast-track/README_ko.html">CRA Fast Track — CRA 보고 지원</a><a  href="docs/cra-fast-track/cra-reporting_ko.html">CRA Reporting Procedure — CRA 보고 지침</a></details><details open><summary>서식</summary><a  href="templates/02-analysis/analysis-report_ko.html">Vulnerability Analysis Report — 취약점 분석보고서</a><a  href="templates/02-analysis/reproduction-evidence-record_ko.html">재현절차 및 기술증적 기록</a><a  href="templates/04-remediation/mitigation-procedure_ko.html">문서화된 완화책 — 적용·확인·원복 절차</a><a  href="templates/05-verification/test-evidence-record_ko.html">Test Evidence — 시험 증적 기록</a><a  href="templates/06-notification/customer-advisory_ko.html">Security Advisory — 사용자 보안 통지 초안</a><a  href="templates/06-notification/manufacturer-notification_ko.html">Manufacturer Notification — 제조자 통지</a><a  href="templates/07-closure/capa-lessons-learned_ko.html">CAPA / Lessons Learned Action — 개선조치 기록</a><a  href="templates/07-closure/evidence-manifest-record_ko.html">Evidence Manifest — 증적 목록·무결성 기록</a><a  href="templates/README_ko.html">PSIRT 보조 자료·제출 서식 안내</a><a  href="templates/cra-fast-track/72h-notification_ko.html">CRA 72시간 취약점·사고 통지 서식</a><a  href="templates/cra-fast-track/actively-exploited-vulnerability-final-report_ko.html">CRA 적극 악용 취약점 최종보고 서식</a><a  href="templates/cra-fast-track/early-warning_ko.html">CRA Early Warning Template — CRA 초기 경보 서식</a><a  href="templates/cra-fast-track/severe-incident-final-report_ko.html">CRA 중대 사고 최종보고 서식</a><a  href="templates/cra-fast-track/submission-tracking_ko.html">CRA Submission Tracking — CRA 제출 추적 기록</a></details><details><summary>첨부 자료</summary><a href="docs/common/PSIRT-7-Step-Flowchart-v0.5_ko.pptx">PSIRT-7-Step-Flowchart-v0.5_ko.pptx</a><a href="docs/common/PSIRT-7-Step-v0.5_ko.drawio">PSIRT-7-Step-v0.5_ko.drawio</a><a href="docs/common/psirt-organization-chart.png">psirt-organization-chart.png</a></details></nav></aside>
+<main id="content"><div class="breadcrumb">PSIRT / 운영 문서</div><article><h1 id="mechatro-psirt">Mechatro PSIRT</h1>
+<p>언어: <strong>한국어</strong> | <a href="README.html">English</a></p>
+<p>Mechatro의 제품 보안 취약점 및 보안사고 대응을 위한 내부 운영 저장소입니다.<br />
+Product Security Incident Response Team(PSIRT)의 정책, 운영 절차, 사건 기록 서식과 교육 자료를 관리합니다.<br />
+GitHub의 PSIRT Issue로 제품 보안 사건을 등록하고, 담당자·진행 단계·판단·기한·증적 참조를 기록하며 관리합니다.</p>
+<h2 id="시작하기">시작하기</h2>
+<ul>
+<li><a href="docs/common/PSIRT-Operating-Procedure-v0.5_ko.html">PSIRT 운영 절차서 v0.5</a>: 전체 운영 기준과 단계별 완료 조건</li>
+<li><a href="docs/README_ko.html">단계별 문서 안내</a>: 수행 지침과 공통 정책</li>
+<li><a href="templates/README_ko.html">보조 자료·제출 서식 안내</a>: 필요한 상세 기술·증적 자료와 통지·CRA 제출 서식</li>
+<li><a href="docs/common/roles-and-raci_ko.html">역할 및 RACI</a>, <a href="docs/common/role-based-action-guide_ko.html">역할별 행동 지침</a>: 담당자별 책임과 수행사항</li>
+</ul>
+<p>운영 절차서 v0.5은 현재 <strong>승인 검토본</strong>입니다. 시행일, 승인 및 제조자 연락망·통보 SLA 등 미확정 항목은 해당 절차서에서 확인합니다.</p>
+<h2 id="운영-역할">운영 역할</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Provider(Mechatro)</td>
+<td>제품 개발·생산 및 계약 범위의 PSIRT 지원. 접수·기술 분석, 수정·완화와 검증 지원, 보고자료 초안·증적 제공 및 제조자 상향 보고</td>
+</tr>
+<tr>
+<td>Manufacturer(GGS)</td>
+<td>자사 명칭·상표로 제품을 판매하는 제조자. 제품 영향, 위험수용, 사용자 통지 및 CRA 의무 보고의 최종 판단과 책임</td>
+</tr>
+<tr>
+<td>Mechatro CEO</td>
+<td>Mechatro의 중대한 사업·계약·비용·자원 투입 및 Mechatro 명의의 중대한 대외 발표에 대한 조건부 승인</td>
+</tr>
+</tbody>
+</table>
+<p>Mechatro CEO의 승인은 GGS의 최종 제품·보고 결정을 대신하지 않습니다. Mechatro가 GGS 명의의 외부 통지나 규제 제출을 대행할 때에는 서면 위임 범위와 사건별 승인을 기록합니다.</p>
+<h2 id="psirt-7단계">PSIRT 7단계</h2>
+<table>
+<thead>
+<tr>
+<th>단계</th>
+<th>주요 활동</th>
+<th>수행 지침</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 접수·분류</td>
+<td>신고·탐지 기록, 대상 여부와 초기 위험 확인, Issue 등록 및 CRA 후보 평가</td>
+<td><a href="docs/01-intake-triage/README_ko.html">접수·분류</a></td>
+</tr>
+<tr>
+<td>2. 분석</td>
+<td>재현, 기술 증적 수집, 제품 영향 및 위험평가 갱신</td>
+<td><a href="docs/02-analysis/README_ko.html">분석</a></td>
+</tr>
+<tr>
+<td>3. 판단</td>
+<td>심각도·우선순위 평가, 대응 및 CRA 보고 결정 기록</td>
+<td><a href="docs/03-decision/README_ko.html">판단</a></td>
+</tr>
+<tr>
+<td>4. 수정·완화</td>
+<td>수정·업데이트, 완화책 및 제품 저장소 변경 참조 기록</td>
+<td><a href="docs/04-remediation/README_ko.html">수정·완화</a></td>
+</tr>
+<tr>
+<td>5. 검증</td>
+<td>수정 효과 시험, 검증 증적 및 릴리스 승인 기록</td>
+<td><a href="docs/05-verification/README_ko.html">검증</a></td>
+</tr>
+<tr>
+<td>6. 통지</td>
+<td>제조자·사용자 통지 지원, 승인·제출 및 소통 이력 기록</td>
+<td><a href="docs/06-notification/README_ko.html">통지</a></td>
+</tr>
+<tr>
+<td>7. 종결</td>
+<td>종결 검토, 증적 보존 및 개선조치 기록</td>
+<td><a href="docs/07-closure/README_ko.html">종결</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>CRA Fast Track은 어느 단계에서든 개시하여 7단계 절차와 병행합니다.</strong> CRA 후보는 Issue 생성이나 분석 완료, 6단계 진입을 기다리지 않고 PSIRT Leader와 GGS에 즉시 상향 보고합니다. 상세 기준과 서식은 <a href="docs/cra-fast-track/cra-reporting_ko.html">CRA 보고 지침</a>과 <a href="templates/cra-fast-track/submission-tracking_ko.html">제출 추적 서식</a>을 확인합니다.</p>
+<h2 id="사건-등록과-추적">사건 등록과 추적</h2>
+<ol>
+<li>GitHub의 <strong>New issue → PSIRT Issue</strong> 양식으로 신고·탐지마다 새 Issue와 <code>PSIRT-YYYY-NNNN</code> 식별자를 준비합니다. 중복·비대상도 접수하며 정기 스캔의 동일 후보 재확인은 새 접수와 구분합니다.</li>
+<li>생성 후 제목과 사이드바 ID, Issue Owner·Disposition·출처·Severity·Priority, Assignees·Type·PSIRT Tracker 연결 및 본문의 접수·인지 시각·다음 조치 기한을 확인합니다. 자동 기본값은 실제 접수 내용과 근거에 맞게 정정합니다.</li>
+<li>초기 평가·분류·AEV/SI 판단을 기록하고 신규 대응은 같은 Issue에서 계속 추적합니다. 중복은 대표 Issue와 상호 연결하여 새 정보의 반영·인계 결과를 남기고 비대상은 근거·이관 또는 접수 종결 결과를 기록합니다.</li>
+<li>에이전트의 수정안은 사용자가 검토하여 명시적으로 반영을 승인한 뒤 적용합니다. 통보·종결·규제 제출은 별도 수행 증적을 남깁니다. 상세 기준은 <a href="docs/common/PSIRT-Operating-Procedure-v0.5_ko.html#71-1%EB%8B%A8%EA%B3%84--%EC%A0%91%EC%88%98%EB%B6%84%EB%A5%98-intake--triage">운영 절차서 §7.1</a>을 따릅니다.</li>
+</ol>
+<p>실제 대응은 <strong>1 PSIRT Issue = 1 PSIRT ID = 1 GitHub Issue = 1 Evidence Folder</strong>로 관리합니다. 중복 접수와 대표 Issue는 각각의 PSIRT ID로 연결하며 GitHub Issue 번호(<code>#123</code>)는 이를 대체하지 않습니다. 제목에서 필드로 ID를 복사하는 자동화는 순번 발급이 아닙니다. CVE 등록 에이전트는 명시적 등록 요청 범위에서 순차 ID를 배정하고 등록 결과를 남깁니다. 기존 Intake·Case 기록은 원래 ID·연결·시각·증적 구조를 유지합니다.</p>
+<h2 id="저장소-구성">저장소 구성</h2>
+<table>
+<thead>
+<tr>
+<th>경로</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="docs/README_ko.html">docs/</a></td>
+<td>7단계별 지침, 공통 정책·운영 절차서·RACI·흐름도 및 CRA Fast Track 지침</td>
+</tr>
+<tr>
+<td><a href="templates/README_ko.html">templates/</a></td>
+<td>필요 시 사용하는 상세 기술·시험·증적 자료, 통지문 초안 및 CRA 보고·추적 서식</td>
+</tr>
+</tbody>
+</table>
+<p>RACI와 흐름도는 다음 자료를 참고합니다.</p>
+<ul>
+<li><a href="docs/common/PSIRT-RACI-Explanation_ko.html">RACI 설명 자료</a></li>
+<li><a href="docs/common/PSIRT-7-Step-Flowchart-v0.5_ko.pptx">7단계 흐름도</a></li>
+</ul>
+<h2 id="보안-및-증적-관리">보안 및 증적 관리</h2>
+<p>제품 취약점 신고를 위한 Mechatro 공식 보안 연락처는 <strong>security@mechatro.co.kr</strong>입니다. GitHub Issue는 내부 추적에 사용하며 외부 공개 신고 채널로 사용하지 않습니다.</p>
+<ul>
+<li>Issue에는 필요한 최소 정보와 제한된 Evidence Repository의 참조 위치를 기록합니다.</li>
+<li>비밀번호, API 토큰, 비밀키, 개인정보, 민감한 원본 로그·패킷 캡처·메모리 덤프, exploit binary 및 고위험 PoC 원본은 커밋하지 않습니다.</li>
+<li>제품 코드 수정은 해당 제품 저장소에서 수행하고, 이 저장소에는 commit·PR 링크와 판단·검증 이력을 남깁니다.</li>
+<li>저장소 접근은 최소권한 원칙을 적용합니다. 외부 공개 또는 다른 저장소로 복사하기 전에는 PSIRT Leader 승인을 받습니다.</li>
+<li>비밀정보가 커밋되면 즉시 폐기·회전하고 PSIRT Leader에게 알린 뒤 노출 범위를 확인합니다.</li>
+</ul>
+<p>자세한 기준은 <a href="docs/common/psirt-policy_ko.html">PSIRT 정책</a>, <a href="docs/common/evidence-management_ko.html">증적 관리</a>, <a href="docs/common/retention-policy_ko.html">보존 정책</a>을 따릅니다.</p>
+<h2 id="문서-변경">문서 변경</h2>
+<p>정책·절차·서식 변경은 작업 브랜치에서 수행하고 변경 목적과 영향을 기록한 Pull Request로 검토합니다. PSIRT Leader 또는 지정 검토자의 승인 후 <code>main</code>에 병합합니다.</p>
+<p>검토 시 7단계 절차와의 일관성, CRA 관련 영향, Mechatro와 GGS의 책임 구분, 기존 사건 기록·증적 구조와의 호환성을 확인합니다.</p>
+</article><footer>Mechatro PSIRT · 공개 문서 열람본 <a href="files/README_ko.md" download>원본 다운로드</a><p>이 사이트는 문서의 게시 시점 사본입니다. 내부 승인·검토 상태는 각 문서의 표기를 따릅니다.</p></footer></main><aside class="toc"><div>이 문서의 내용</div><a class="h2" href="#시작하기">시작하기</a><a class="h2" href="#운영-역할">운영 역할</a><a class="h2" href="#psirt-7단계">PSIRT 7단계</a><a class="h2" href="#사건-등록과-추적">사건 등록과 추적</a><a class="h2" href="#저장소-구성">저장소 구성</a><a class="h2" href="#보안-및-증적-관리">보안 및 증적 관리</a><a class="h2" href="#문서-변경">문서 변경</a></aside></div>
+<script type="application/json" id="site-base">""</script></body></html>

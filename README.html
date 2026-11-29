@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mechatro PSIRT · Mechatro PSIRT</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><a class="skip" href="#content">본문으로 이동</a><header><a class="brand" href="index.html"><b>M</b> Mechatro <strong>PSIRT</strong></a><span class="header-label">문서 라이브러리</span><button id="menu" aria-expanded="false" aria-controls="navigation">문서 목록</button></header>
+<div class="layout"><aside id="navigation"><label for="search">문서 검색</label><input id="search" type="search" placeholder="제목 또는 내용 검색" autocomplete="off"><div id="results" aria-live="polite"></div><nav><details open><summary>소개</summary><a aria-current=page href="README.html">Mechatro PSIRT</a><a  href="README_ko.html">Mechatro PSIRT</a></details><details open><summary>공통 정책과 운영</summary><a  href="docs/common/PSIRT-Operating-Procedure-v0.5_ko.html">PSIRT 운영 절차서</a><a  href="docs/common/PSIRT-RACI-Explanation_ko.html">PSIRT RACI 설명 자료</a><a  href="docs/common/classification-policy_ko.html">PSIRT 분류 정책</a><a  href="docs/common/evidence-management_ko.html">PSIRT 증적 관리</a><a  href="docs/common/psirt-policy_ko.html">PSIRT 정책</a><a  href="docs/common/retention-policy_ko.html">PSIRT 보존 정책</a><a  href="docs/common/role-based-action-guide_ko.html">PSIRT 역할별 단계별 행동 지침</a><a  href="docs/common/roles-and-raci_ko.html">PSIRT Roles and RACI</a></details><details open><summary>단계별 수행 지침</summary><a  href="docs/01-intake-triage/README_ko.html">1단계 — 접수·분류</a><a  href="docs/01-intake-triage/intake-deliverables-guide_ko.html">1단계 기록 지침 — 접수·분류</a><a  href="docs/02-analysis/README_ko.html">2단계 — 분석</a><a  href="docs/02-analysis/analysis-deliverables-guide_ko.html">2단계 기록 지침 — 분석</a><a  href="docs/03-decision/README_ko.html">3단계 — 판단</a><a  href="docs/03-decision/decision-deliverables-guide_ko.html">3단계 기록 지침 — 판단</a><a  href="docs/04-remediation/README_ko.html">4단계 — 수정·완화</a><a  href="docs/04-remediation/remediation-deliverables-guide_ko.html">4단계 기록 지침 — 수정·완화</a><a  href="docs/05-verification/README_ko.html">5단계 — 검증</a><a  href="docs/05-verification/verification-deliverables-guide_ko.html">5단계 기록 지침 — 검증</a><a  href="docs/06-notification/README_ko.html">6단계 — 통지</a><a  href="docs/06-notification/notification-deliverables-guide_ko.html">6단계 기록 지침 — 통지</a><a  href="docs/07-closure/README_ko.html">7단계 — 종결</a><a  href="docs/07-closure/closure-deliverables-guide_ko.html">7단계 기록 지침 — 종결</a><a  href="docs/README_ko.html">PSIRT 단계별 문서 안내</a></details><details open><summary>CRA Fast Track</summary><a  href="docs/cra-fast-track/README_ko.html">CRA Fast Track — CRA 보고 지원</a><a  href="docs/cra-fast-track/cra-reporting_ko.html">CRA Reporting Procedure — CRA 보고 지침</a></details><details open><summary>서식</summary><a  href="templates/02-analysis/analysis-report_ko.html">Vulnerability Analysis Report — 취약점 분석보고서</a><a  href="templates/02-analysis/reproduction-evidence-record_ko.html">재현절차 및 기술증적 기록</a><a  href="templates/04-remediation/mitigation-procedure_ko.html">문서화된 완화책 — 적용·확인·원복 절차</a><a  href="templates/05-verification/test-evidence-record_ko.html">Test Evidence — 시험 증적 기록</a><a  href="templates/06-notification/customer-advisory_ko.html">Security Advisory — 사용자 보안 통지 초안</a><a  href="templates/06-notification/manufacturer-notification_ko.html">Manufacturer Notification — 제조자 통지</a><a  href="templates/07-closure/capa-lessons-learned_ko.html">CAPA / Lessons Learned Action — 개선조치 기록</a><a  href="templates/07-closure/evidence-manifest-record_ko.html">Evidence Manifest — 증적 목록·무결성 기록</a><a  href="templates/README_ko.html">PSIRT 보조 자료·제출 서식 안내</a><a  href="templates/cra-fast-track/72h-notification_ko.html">CRA 72시간 취약점·사고 통지 서식</a><a  href="templates/cra-fast-track/actively-exploited-vulnerability-final-report_ko.html">CRA 적극 악용 취약점 최종보고 서식</a><a  href="templates/cra-fast-track/early-warning_ko.html">CRA Early Warning Template — CRA 초기 경보 서식</a><a  href="templates/cra-fast-track/severe-incident-final-report_ko.html">CRA 중대 사고 최종보고 서식</a><a  href="templates/cra-fast-track/submission-tracking_ko.html">CRA Submission Tracking — CRA 제출 추적 기록</a></details><details><summary>첨부 자료</summary><a href="docs/common/PSIRT-7-Step-Flowchart-v0.5_ko.pptx">PSIRT-7-Step-Flowchart-v0.5_ko.pptx</a><a href="docs/common/PSIRT-7-Step-v0.5_ko.drawio">PSIRT-7-Step-v0.5_ko.drawio</a><a href="docs/common/psirt-organization-chart.png">psirt-organization-chart.png</a></details></nav></aside>
+<main id="content"><div class="breadcrumb">PSIRT / 운영 문서</div><article><h1 id="mechatro-psirt">Mechatro PSIRT</h1>
+<p>Language: <strong>English</strong> | <a href="README_ko.html">한국어</a></p>
+<p>This internal repository supports Mechatro's response to product security vulnerabilities and incidents.<br />
+It maintains Product Security Incident Response Team (PSIRT) policies, operating procedures, incident record templates, and training materials.<br />
+GitHub Issues serve as PSIRT Issues to register product security incidents and track owners, process stages, decisions, deadlines, and evidence references.</p>
+<h2 id="getting-started">Getting Started</h2>
+<ul>
+<li><a href="docs/common/PSIRT-Operating-Procedure-v0.5_ko.html">PSIRT Operating Procedure v0.5</a>: overall operating requirements and completion criteria for each stage</li>
+<li><a href="docs/README_ko.html">Documents by Stage</a>: activity guides and common policies</li>
+<li><a href="templates/README_ko.html">Templates by Stage</a>: optional supporting artifacts and reporting forms</li>
+<li><a href="docs/common/roles-and-raci_ko.html">Roles and RACI</a>, <a href="docs/common/role-based-action-guide_ko.html">Role-Based Action Guide</a>: responsibilities and activities for each role</li>
+</ul>
+<p>The linked operating documents and templates are in Korean.</p>
+<p>Operating Procedure v0.5 is currently a <strong>draft under approval review</strong>. Refer to the procedure for unresolved items, including the effective date, approvals, manufacturer contacts, and notification SLAs.</p>
+<h2 id="operating-roles">Operating Roles</h2>
+<table>
+<thead>
+<tr>
+<th>Party</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Provider(Mechatro)</td>
+<td>Product development, production, and PSIRT support within the contractual scope: intake and technical analysis, remediation and verification support, draft reporting materials and evidence, and escalation to the manufacturer</td>
+</tr>
+<tr>
+<td>Manufacturer(GGS)</td>
+<td>The manufacturer selling products under its own name or trademark, with final decision authority and responsibility for product impact, risk acceptance, user notification, and mandatory CRA reporting</td>
+</tr>
+<tr>
+<td>Mechatro CEO</td>
+<td>Conditional approval of major Mechatro business, contractual, cost, and resource commitments, and material external statements made in Mechatro's name</td>
+</tr>
+</tbody>
+</table>
+<p>Mechatro CEO approval does not replace GGS's final product or reporting decisions. When Mechatro sends external notifications or submits regulatory reports on behalf of GGS, it records the scope of written delegation and case-specific approval.</p>
+<h2 id="seven-psirt-stages">Seven PSIRT Stages</h2>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Main Activities</th>
+<th>Activity Guide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Intake/Triage</td>
+<td>Record reports and detections, assess scope and initial risk, register Issues, and assess CRA candidates</td>
+<td><a href="docs/01-intake-triage/README_ko.html">Intake/Triage</a></td>
+</tr>
+<tr>
+<td>2. Analysis</td>
+<td>Reproduce the issue, collect technical evidence, and update product impact and risk assessments</td>
+<td><a href="docs/02-analysis/README_ko.html">Analysis</a></td>
+</tr>
+<tr>
+<td>3. Decision</td>
+<td>Assess severity and priority, and record response and CRA reporting decisions</td>
+<td><a href="docs/03-decision/README_ko.html">Decision</a></td>
+</tr>
+<tr>
+<td>4. Remediation</td>
+<td>Record fixes, updates, mitigations, and references to product repository changes</td>
+<td><a href="docs/04-remediation/README_ko.html">Remediation</a></td>
+</tr>
+<tr>
+<td>5. Verification</td>
+<td>Test remediation effectiveness, retain verification evidence, and record release approval</td>
+<td><a href="docs/05-verification/README_ko.html">Verification</a></td>
+</tr>
+<tr>
+<td>6. Notification</td>
+<td>Support manufacturer and user notifications, and record approvals, submissions, and communication history</td>
+<td><a href="docs/06-notification/README_ko.html">Notification</a></td>
+</tr>
+<tr>
+<td>7. Closure</td>
+<td>Review closure readiness, retain evidence, and record improvement actions</td>
+<td><a href="docs/07-closure/README_ko.html">Closure</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>CRA Fast Track can start at any stage and runs in parallel with the seven-stage procedure.</strong> Escalate CRA candidates immediately to the PSIRT Leader and GGS without waiting for Issue creation, analysis completion, or Stage 6. Refer to the <a href="docs/cra-fast-track/cra-reporting_ko.html">CRA Reporting Procedure</a> and <a href="templates/cra-fast-track/submission-tracking_ko.html">Submission Tracking Template</a> for detailed requirements and templates.</p>
+<h2 id="incident-registration-and-tracking">Incident Registration and Tracking</h2>
+<ol>
+<li>Use <strong>New issue → PSIRT Issue</strong> for each new report or detection, including duplicate and out-of-scope reports, with a unique <code>PSIRT-YYYY-NNNN</code> ID. Repeated monitoring of an unchanged candidate does not itself create a new intake.</li>
+<li>After creation, verify the title and sidebar IDs, owner, disposition, source, severity, priority, assignees, type, Tracker connection, and body timestamps and next-action deadline. Correct defaults against the actual report and evidence.</li>
+<li>Record initial product impact, triage, and AEV/SI assessments. Continue new response work in the same Issue. Cross-link duplicate reports to the representative Issue and record new-information handling or handover before considering intake closure.</li>
+<li>Apply an agent's proposed update only after the user reviews and explicitly approves that proposal. Record actual notifications, closure, and regulatory submissions separately. See <a href="docs/common/PSIRT-Operating-Procedure-v0.5_ko.html#71-1%EB%8B%A8%EA%B3%84--%EC%A0%91%EC%88%98%EB%B6%84%EB%A5%98-intake--triage">Operating Procedure §7.1</a>.</li>
+</ol>
+<p>Manage response work using <strong>1 PSIRT Issue = 1 PSIRT ID = 1 GitHub Issue = 1 Evidence Folder</strong>. Cross-reference the PSIRT IDs of the duplicate report and its representative Issue. GitHub Issue numbers do not replace these identifiers. Copying an ID from the title into a field does not allocate a sequence number; the CVE registration agent may allocate sequential IDs within an explicit registration request and preserves receipts. Keep existing Intake and Case records, IDs, links, timestamps, and evidence structures intact.</p>
+<h2 id="repository-structure">Repository Structure</h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="docs/README_ko.html">docs/</a></td>
+<td>Guides for the seven stages, common policies, operating procedures, RACI, flowcharts, and CRA Fast Track guidance</td>
+</tr>
+<tr>
+<td><a href="templates/README_ko.html">templates/</a></td>
+<td>Optional technical, test and evidence artifacts, notification drafts, and CRA reporting and tracking forms</td>
+</tr>
+</tbody>
+</table>
+<p>Refer to the following materials for RACI and process flowcharts:</p>
+<ul>
+<li><a href="docs/common/PSIRT-RACI-Explanation_ko.html">RACI Explanation</a></li>
+<li><a href="docs/common/PSIRT-7-Step-Flowchart-v0.5_ko.pptx">Seven-Stage Flowchart</a></li>
+</ul>
+<h2 id="security-and-evidence-management">Security and Evidence Management</h2>
+<p>Mechatro's official security contact for product vulnerability reports is <strong>security@mechatro.co.kr</strong>. GitHub Issues are used for internal tracking and are not a public reporting channel.</p>
+<ul>
+<li>Record only the minimum necessary information and references to the restricted Evidence Repository in Issues.</li>
+<li>Do not commit passwords, API tokens, private keys, personal data, sensitive original logs, packet captures, memory dumps, exploit binaries, or original high-risk proofs of concept.</li>
+<li>Make product code changes in the relevant product repository. Record commit and PR links, decisions, and verification history in this repository.</li>
+<li>Apply least-privilege access to the repository. Obtain PSIRT Leader approval before public disclosure or copying materials to another repository.</li>
+<li>If secrets are committed, revoke and rotate them immediately, notify the PSIRT Leader, and assess the scope of exposure.</li>
+</ul>
+<p>Follow the <a href="docs/common/psirt-policy_ko.html">PSIRT Policy</a>, <a href="docs/common/evidence-management_ko.html">Evidence Management Guide</a>, and <a href="docs/common/retention-policy_ko.html">Retention Policy</a> for detailed requirements.</p>
+<h2 id="document-changes">Document Changes</h2>
+<p>Make policy, procedure, and template changes on a working branch and submit a Pull Request describing their purpose and impact. Merge into <code>main</code> after approval by the PSIRT Leader or a designated reviewer.</p>
+<p>Review consistency with the seven-stage procedure, CRA-related impact, the division of responsibilities between Mechatro and GGS, and compatibility with existing incident records and evidence structures.</p>
+</article><footer>Mechatro PSIRT · 공개 문서 열람본 <a href="files/README.md" download>원본 다운로드</a><p>이 사이트는 문서의 게시 시점 사본입니다. 내부 승인·검토 상태는 각 문서의 표기를 따릅니다.</p></footer></main><aside class="toc"><div>이 문서의 내용</div><a class="h2" href="#getting-started">Getting Started</a><a class="h2" href="#operating-roles">Operating Roles</a><a class="h2" href="#seven-psirt-stages">Seven PSIRT Stages</a><a class="h2" href="#incident-registration-and-tracking">Incident Registration and Tracking</a><a class="h2" href="#repository-structure">Repository Structure</a><a class="h2" href="#security-and-evidence-management">Security and Evidence Management</a><a class="h2" href="#document-changes">Document Changes</a></aside></div>
+<script type="application/json" id="site-base">""</script></body></html>

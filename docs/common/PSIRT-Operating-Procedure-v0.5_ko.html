@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PSIRT 운영 절차서 · Mechatro PSIRT</title><link rel="stylesheet" href="../../style.css"><script src="../../app.js" defer></script></head>
+<body><a class="skip" href="#content">본문으로 이동</a><header><a class="brand" href="../../index.html"><b>M</b> Mechatro <strong>PSIRT</strong></a><span class="header-label">문서 라이브러리</span><button id="menu" aria-expanded="false" aria-controls="navigation">문서 목록</button></header>
+<div class="layout"><aside id="navigation"><label for="search">문서 검색</label><input id="search" type="search" placeholder="제목 또는 내용 검색" autocomplete="off"><div id="results" aria-live="polite"></div><nav><details open><summary>소개</summary><a  href="../../README.html">Mechatro PSIRT</a><a  href="../../README_ko.html">Mechatro PSIRT</a></details><details open><summary>공통 정책과 운영</summary><a aria-current=page href="../../docs/common/PSIRT-Operating-Procedure-v0.5_ko.html">PSIRT 운영 절차서</a><a  href="../../docs/common/PSIRT-RACI-Explanation_ko.html">PSIRT RACI 설명 자료</a><a  href="../../docs/common/classification-policy_ko.html">PSIRT 분류 정책</a><a  href="../../docs/common/evidence-management_ko.html">PSIRT 증적 관리</a><a  href="../../docs/common/psirt-policy_ko.html">PSIRT 정책</a><a  href="../../docs/common/retention-policy_ko.html">PSIRT 보존 정책</a><a  href="../../docs/common/role-based-action-guide_ko.html">PSIRT 역할별 단계별 행동 지침</a><a  href="../../docs/common/roles-and-raci_ko.html">PSIRT Roles and RACI</a></details><details open><summary>단계별 수행 지침</summary><a  href="../../docs/01-intake-triage/README_ko.html">1단계 — 접수·분류</a><a  href="../../docs/01-intake-triage/intake-deliverables-guide_ko.html">1단계 기록 지침 — 접수·분류</a><a  href="../../docs/02-analysis/README_ko.html">2단계 — 분석</a><a  href="../../docs/02-analysis/analysis-deliverables-guide_ko.html">2단계 기록 지침 — 분석</a><a  href="../../docs/03-decision/README_ko.html">3단계 — 판단</a><a  href="../../docs/03-decision/decision-deliverables-guide_ko.html">3단계 기록 지침 — 판단</a><a  href="../../docs/04-remediation/README_ko.html">4단계 — 수정·완화</a><a  href="../../docs/04-remediation/remediation-deliverables-guide_ko.html">4단계 기록 지침 — 수정·완화</a><a  href="../../docs/05-verification/README_ko.html">5단계 — 검증</a><a  href="../../docs/05-verification/verification-deliverables-guide_ko.html">5단계 기록 지침 — 검증</a><a  href="../../docs/06-notification/README_ko.html">6단계 — 통지</a><a  href="../../docs/06-notification/notification-deliverables-guide_ko.html">6단계 기록 지침 — 통지</a><a  href="../../docs/07-closure/README_ko.html">7단계 — 종결</a><a  href="../../docs/07-closure/closure-deliverables-guide_ko.html">7단계 기록 지침 — 종결</a><a  href="../../docs/README_ko.html">PSIRT 단계별 문서 안내</a></details><details open><summary>CRA Fast Track</summary><a  href="../../docs/cra-fast-track/README_ko.html">CRA Fast Track — CRA 보고 지원</a><a  href="../../docs/cra-fast-track/cra-reporting_ko.html">CRA Reporting Procedure — CRA 보고 지침</a></details><details open><summary>서식</summary><a  href="../../templates/02-analysis/analysis-report_ko.html">Vulnerability Analysis Report — 취약점 분석보고서</a><a  href="../../templates/02-analysis/reproduction-evidence-record_ko.html">재현절차 및 기술증적 기록</a><a  href="../../templates/04-remediation/mitigation-procedure_ko.html">문서화된 완화책 — 적용·확인·원복 절차</a><a  href="../../templates/05-verification/test-evidence-record_ko.html">Test Evidence — 시험 증적 기록</a><a  href="../../templates/06-notification/customer-advisory_ko.html">Security Advisory — 사용자 보안 통지 초안</a><a  href="../../templates/06-notification/manufacturer-notification_ko.html">Manufacturer Notification — 제조자 통지</a><a  href="../../templates/07-closure/capa-lessons-learned_ko.html">CAPA / Lessons Learned Action — 개선조치 기록</a><a  href="../../templates/07-closure/evidence-manifest-record_ko.html">Evidence Manifest — 증적 목록·무결성 기록</a><a  href="../../templates/README_ko.html">PSIRT 보조 자료·제출 서식 안내</a><a  href="../../templates/cra-fast-track/72h-notification_ko.html">CRA 72시간 취약점·사고 통지 서식</a><a  href="../../templates/cra-fast-track/actively-exploited-vulnerability-final-report_ko.html">CRA 적극 악용 취약점 최종보고 서식</a><a  href="../../templates/cra-fast-track/early-warning_ko.html">CRA Early Warning Template — CRA 초기 경보 서식</a><a  href="../../templates/cra-fast-track/severe-incident-final-report_ko.html">CRA 중대 사고 최종보고 서식</a><a  href="../../templates/cra-fast-track/submission-tracking_ko.html">CRA Submission Tracking — CRA 제출 추적 기록</a></details><details><summary>첨부 자료</summary><a href="../../docs/common/PSIRT-7-Step-Flowchart-v0.5_ko.pptx">PSIRT-7-Step-Flowchart-v0.5_ko.pptx</a><a href="../../docs/common/PSIRT-7-Step-v0.5_ko.drawio">PSIRT-7-Step-v0.5_ko.drawio</a><a href="../../docs/common/psirt-organization-chart.png">psirt-organization-chart.png</a></details></nav></aside>
+<main id="content"><div class="breadcrumb">PSIRT / 운영 문서</div><article><h1 id="psirt-운영-절차서">PSIRT 운영 절차서</h1>
+<p><strong>Product Security Incident Response Team Operating Procedure</strong>
+<strong>Provider(Mechatro)–Manufacturer(GGS) 운영모델</strong></p>
+<table>
+<thead>
+<tr>
+<th>문서관리 항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>문서번호</td>
+<td>PSIRT-PRO-001</td>
+</tr>
+<tr>
+<td>버전</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>상태</td>
+<td>승인 검토본 — 2026-11-27 운영 변경 반영</td>
+</tr>
+<tr>
+<td>시행일</td>
+<td>[YYYY-MM-DD]</td>
+</tr>
+<tr>
+<td>문서 소유자</td>
+<td>Provider(Mechatro) PSIRT Leader</td>
+</tr>
+<tr>
+<td>보안등급</td>
+<td>Internal / 필요 시 Confidential</td>
+</tr>
+<tr>
+<td>정기 검토주기</td>
+<td>최소 연 1회 및 중대 사건·규제·절차 변경 후</td>
+</tr>
+<tr>
+<td>기준일</td>
+<td>운영 변경 검토: 2026-11-27 / 공식 자료: 부록 B</td>
+</tr>
+</tbody>
+</table>
+<h2 id="승인">승인</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>조직/역할</th>
+<th>성명</th>
+<th>서명</th>
+<th>일자</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>작성</td>
+<td>Provider(Mechatro) PSIRT Leader</td>
+<td>김동율</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>검토</td>
+<td>Provider(Mechatro) QA/Compliance</td>
+<td>[지정 필요]</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>조건부 사업 승인</td>
+<td>Provider(Mechatro) CEO</td>
+<td>[직책자]</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>제조자 승인</td>
+<td>Manufacturer(GGS) Owner/Approver</td>
+<td>[지정 필요]</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Provider(Mechatro) CEO 승인은 Provider의 중대한 사업·계약·비용·자원 투입 또는 Mechatro 명의의 중대한 대외 발표에 한정한다. 제품 영향, 위험수용, 사용자 통지 및 CRA 보고에 관한 최종 결정과 법적 책임은 Manufacturer(GGS)에 있다.</p>
+</blockquote>
+<h2 id="배포-및-미확정-운영정보">배포 및 미확정 운영정보</h2>
+<p>본 절차서는 Provider(Mechatro) PSIRT Core, R&amp;D, QA, CS 및 Manufacturer(GGS)의 지정 담당자에게 통제 배포한다. 다음 항목은 운영 개시 전에 Manufacturer(GGS)와 확정해야 한다.</p>
+<ul>
+<li>Manufacturer(GGS) PSIRT/보안 연락처 및 연중무휴 비상 연락망</li>
+<li>Provider-to-Manufacturer 계약상 통보 SLA와 무응답 시 Escalation 경로</li>
+<li>제품별 지원기간, 보안 업데이트 채널 및 사용자 통지 채널</li>
+</ul>
+<p>본 문서는 내부 운영 절차이며 개별 사건의 법률의견을 대체하지 않는다.</p>
+<hr />
+<h1 id="1-목적">1. 목적</h1>
+<p>본 절차서는 Manufacturer(GGS)의 제품과 그 구성요소에서 발견되거나 의심되는 취약점 및 제품 보안사고를 Provider(Mechatro)가 일관되게 접수·분류, 분석, 판단 지원, 수정·완화, 검증, 통지 지원 및 종결하기 위한 운영 기준을 정한다.</p>
+<p>목적은 다음과 같다.</p>
+<ul>
+<li>제품 보안 위험을 신속하게 식별하고 최종 사용자 영향을 최소화한다.</li>
+<li>Manufacturer(GGS)의 CRA상 취약점 처리 및 Article 14 보고를 지원한다.</li>
+<li>CVD, SBOM/구성요소 추적, 보안 업데이트 및 사용자 통지를 7단계 절차에 연결한다.</li>
+<li>Provider(Mechatro)의 기술적 권고와 Manufacturer(GGS)의 최종 법적·제품 결정을 명확히 구분한다.</li>
+<li>모든 판단·수정·검증·통지의 재현 가능하고 감사 가능한 증적을 보존한다.</li>
+</ul>
+<h1 id="2-적용-범위">2. 적용 범위</h1>
+<h2 id="21-대상">2.1 대상</h2>
+<ul>
+<li>Provider(Mechatro)가 개발·생산·유지보수하거나 계약상 지원하는 제품</li>
+<li>Firmware, Embedded Linux, Bootloader 및 Application Software</li>
+<li>OSS, Third-party Software/Library 및 공급업체 구성요소</li>
+<li>FPGA/Firmware Image 및 보안 관련 하드웨어 구성요소</li>
+<li>개발, 생산, 배포, 유지보수 및 지원 과정의 제품 사이버보안 사건</li>
+<li>외부 신고, 고객 제보, 내부 시험, CVE/SBOM 모니터링 및 공급망 통지</li>
+</ul>
+<h2 id="22-제외-및-전환">2.2 제외 및 전환</h2>
+<p>일반 설치·설정 문의, 사용법 문의, 단순 로그인 실패, 보안 영향이 없는 기능 오류, 통상적 하드웨어 고장 등은 원칙적으로 PSIRT 대상이 아니다. 다만 조사 중 취약점, 무단 접근, 정보 유출, 악성코드 또는 보안기능 영향이 확인되거나 합리적으로 의심되면 즉시 PSIRT Issue로 전환한다.</p>
+<h1 id="3-관련-규정-및-기준">3. 관련 규정 및 기준</h1>
+<ul>
+<li>Regulation (EU) 2024/2847 — Cyber Resilience Act(CRA)</li>
+<li>CRA Article 13 — Obligations of manufacturers</li>
+<li>CRA Article 14 — Reporting obligations of manufacturers</li>
+<li>CRA Article 15 — Voluntary reporting</li>
+<li>CRA Article 16 — Single Reporting Platform</li>
+<li>CRA Article 69 및 Article 71 — Transitional provisions, application dates</li>
+<li>CRA Annex I Part I 및 Part II — Essential cybersecurity and vulnerability-handling requirements</li>
+<li>CRA Annex II — Information and instructions to the user</li>
+<li>CRA Annex VII — Technical documentation</li>
+<li>ISO/IEC 29147 — Vulnerability disclosure</li>
+<li>ISO/IEC 30111 — Vulnerability handling processes</li>
+<li>사내 PSIRT Policy, Classification Policy, Evidence Management 및 Retention Policy</li>
+<li>제품별 Secure Development, Risk Management 및 Software Update 절차</li>
+</ul>
+<p>공식 기준 링크:</p>
+<ul>
+<li>CRA: https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng</li>
+<li>ENISA CRA SRP: https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp</li>
+<li>ENISA CRA SRP FAQ: https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp/frequently-asked-questions</li>
+</ul>
+<h1 id="4-용어-및-시각-기준">4. 용어 및 시각 기준</h1>
+<h2 id="41-vulnerability">4.1 Vulnerability</h2>
+<p>사이버 위협에 의해 악용될 수 있는 제품의 약점, 결함 또는 취약한 특성이다. 실제 악용이나 피해가 아직 없어도 취약점은 존재할 수 있다.</p>
+<h2 id="42-psirt-issue">4.2 PSIRT Issue</h2>
+<p>본 절차에서 <strong>PSIRT Issue</strong>는 취약점 또는 제품 보안영향을 접수부터 종결까지 7단계 절차에 따라 조사·결정·조치하기 위해 하나의 PSIRT ID로 관리하는 업무 단위이다. 침해 성공이나 실제 피해가 확인되어야만 등록하는 개념이 아니며, CRA의 <code>Severe Incident</code>보다 넓다.</p>
+<p>다음 중 하나 이상이 신뢰할 수 있는 정보로 확인되거나 합리적으로 의심되면 PSIRT Issue로 등록한다.</p>
+<ol>
+<li>대상 제품 또는 구성요소에 악용 가능한 취약점이 존재할 가능성</li>
+<li>무단 접근·권한상승·코드 실행·데이터 노출 또는 변조가 발생했거나 시도된 정황</li>
+<li>제품의 가용성·인증성·무결성·기밀성 또는 보안기능이 저하되었거나 우회될 가능성</li>
+<li>제품, 사용자 시스템 또는 개발·생산·배포 과정에 악성코드가 유입·실행되었거나 그 가능성</li>
+<li>서명키·자격증명·업데이트·SBOM·공급망 문제로 제품 보안이 영향을 받을 가능성</li>
+<li>AEV 또는 Severe Incident에 해당할 가능성</li>
+</ol>
+<p>판정 시 실제 피해의 확정까지 기다리지 않는다. 정보가 부족하지만 제품 보안영향을 합리적으로 배제할 수 없으면 <code>Under Investigation</code> PSIRT Issue로 등록하고, 조사 결과에 따라 유지·병합·비대상 종결한다. 단순 사용문의, 보안 영향이 없는 기능·하드웨어 장애, 근거 없는 스팸은 비대상으로 분류하고 판정 근거와 이관·종결 결과를 접수한 Issue에 남긴다.</p>
+<p>신규 접수는 <code>PSIRT Issue</code> 양식을 사용한다. 신고·탐지마다 중복·비대상을 포함해 새 Issue와 고유한 <code>PSIRT-YYYY-NNNN</code> 식별자를 부여하고, 초기 분류부터 후속 대응까지 같은 Issue에서 관리한다. Issue 생성 자체는 제품 영향 확정이나 정식 대응 완료를 의미하지 않는다. 대응이 필요한 신규 건은 접수한 Issue에서 계속 관리한다.</p>
+<p>중복 접수의 PSIRT ID는 이번 접수의 식별자이며 대표 Issue를 새로 만드는 의미가 아니다. 제품·버전·구성·문제·대응 범위를 대조하여 대표 Issue와 상호 연결하고 새 정보의 검토·반영 또는 조치 인계 결과를 기록한다. 동일 CVE만으로 중복을 확정하지 않는다. 대표 Issue의 최초 인지 시각·보고 이력·기한을 유지하며 접수 원본은 대표 Issue의 Evidence Folder에서 추적할 수 있게 연결한다.</p>
+<p>중복 여부와 별개로 추가 신고에 새로운 영향버전, 실제 악용 증거, 보안영향 확대 또는 수정 실패 등 새로운 정보가 있는지 검토한다. 진행 중인 동일 Issue에서 처리할 수 있는 정보는 해당 Issue의 분석·판단과 대응에 반영한다. 그 외 별도 대응이 필요한 보안 문제는 모두 7.1의 동일한 새 Issue 등록 절차로 처리한다. 종결된 Issue는 다시 열지 않으며, 대응이 필요하지 않은 단순 중복 신고는 접수기록과 검토 결과만 기존 Issue에 연결한다. AEV/SI 가능성이 확인되거나 합리적으로 의심되면 분류 결과와 관계없이 8장의 CRA Fast Track을 적용한다.</p>
+<p>새 Issue 등록 시 관련 Issue가 있으면 등록 사유, 관련 PSIRT ID·Issue 링크 및 증적 참조 위치를 서로 기록한다. 관련 Issue의 존재나 종결 여부에 따라 별도의 등록 절차를 두지 않는다.</p>
+<h2 id="43-proof-of-conceptpoc">4.3 Proof of Concept(PoC)</h2>
+<p>취약점의 존재, 재현 가능성 또는 악용 경로를 제한된 환경에서 입증하기 위한 코드, 절차, 입력값 또는 시연 자료이다. PoC는 분석·검증 목적으로 승인된 격리 환경에서 최소 범위로 취급한다. PoC가 공개되어 있거나 실제로 동작한다는 사실만으로 실제 악용 또는 AEV를 의미하지 않는다.</p>
+<h2 id="44-actively-exploited-vulnerabilityaev">4.4 Actively Exploited Vulnerability(AEV)</h2>
+<p>악의적 행위자가 시스템 소유자의 허가 없이 실제로 취약점을 악용했다는 신뢰할 수 있는 증거가 있는 취약점이다. 선의의 보안 연구자의 발견이나 PoC 존재만으로 자동으로 AEV가 되는 것은 아니다.</p>
+<h2 id="45-severe-incidentsi">4.5 Severe Incident(SI)</h2>
+<p>CRA에서 Severe Incident는 제품이 데이터 또는 기능의 가용성, 인증성, 무결성 또는 기밀성을 보호하는 능력에 부정적 영향을 주거나 줄 수 있는 사건 중 다음 하나 이상에 해당하는 경우이다.</p>
+<ul>
+<li>중요하거나 민감한 데이터 또는 기능의 가용성, 인증성, 무결성 또는 기밀성을 보호하는 제품 능력에 부정적 영향을 주거나 줄 수 있음</li>
+<li>제품 또는 사용자의 네트워크·정보시스템에 악성코드가 도입·실행되었거나 그렇게 될 수 있음</li>
+</ul>
+<h2 id="46-coordinated-vulnerability-disclosurecvd">4.6 Coordinated Vulnerability Disclosure(CVD)</h2>
+<p>신고자, Manufacturer, Provider, 공급자 등 관계자가 수정·완화와 공개 시점을 조정하여 사용자 위험을 줄이는 취약점 공개 절차이다.</p>
+<h2 id="47-regression-test회귀-시험">4.7 Regression Test(회귀 시험)</h2>
+<p>소프트웨어·Firmware·설정 또는 구성요소를 변경한 후 기존 기능과 보안 통제가 의도대로 동작하며, 변경으로 인한 새로운 결함이 발생하지 않았는지 확인하는 시험이다.</p>
+<h2 id="48-single-reporting-platformsrp">4.8 Single Reporting Platform(SRP)</h2>
+<p>Manufacturer가 CRA에 따른 AEV 및 SI 보고의무를 이행할 수 있도록 ENISA가 구축·운영·유지하는 온라인 단일 보고 플랫폼이다.</p>
+<h2 id="49-csirt-designated-as-coordinatorcdac">4.9 CSIRT Designated as Coordinator(CDaC)</h2>
+<p>CRA에 따라 조정자로 지정된 Computer Security Incident Response Team으로, SRP 통지를 최초 수신하고 관련 기관에 전파·조정하는 역할을 한다.</p>
+<h2 id="410-european-union-agency-for-cybersecurityenisa">4.10 European Union Agency for Cybersecurity(ENISA)</h2>
+<p>유럽연합 사이버보안 기관으로, CRA SRP를 구축·운영·유지하고 제출된 통지를 관련 CDaC와 함께 제공받는다.</p>
+<h2 id="411-service-level-agreementsla">4.11 Service Level Agreement(SLA)</h2>
+<p>Provider와 Manufacturer 간에 합의한 통보·응답·처리의 목표시간, 책임 및 Escalation 기준을 정한 서비스 수준 약정이다.</p>
+<h2 id="412-awareness와-기준시각">4.12 Awareness와 기준시각</h2>
+<ul>
+<li><code>P-T0</code>: Provider(Mechatro)가 관련 사실을 인지한 시각</li>
+<li><code>GGS Notification Time</code>: Provider가 Manufacturer(GGS)에 최초 전달한 시각</li>
+<li><code>M-T0</code>: Manufacturer(GGS)가 AEV 또는 SI를 인지한 시각으로 Manufacturer가 확정·기록하는 법정 기한 기준시각</li>
+<li><code>Provisional M-T0</code>: M-T0 확인 전 내부 통제용으로 사용하는 보수적 임시시각</li>
+</ul>
+<p>접수기록과 PSIRT Issue의 P-T0는 다음과 같이 구분한다.</p>
+<ul>
+<li>접수기록의 P-T0는 해당 신고·탐지의 관련 사실을 Provider가 인지한 시각이다. 중복 신고도 이번 신고의 인지 시각을 기록하며, 기존 Issue의 P-T0를 복사하지 않는다.</li>
+<li>PSIRT Issue의 P-T0는 해당 Issue의 관련 사실을 Provider가 최초로 인지한 시각이다. 최초 등록 시 원인이 된 접수기록을 기준으로 기록하고, 이후 중복 신고의 인지 시각이나 Issue 생성 시각으로 덮어쓰지 않는다.</li>
+<li>추가 신고에 새로운 보안정보가 포함되면 그 정보를 인지한 시각과 내용을 별도 이력으로 기록한다. 기존 Issue의 P-T0와 새 정보의 인지 시각을 모두 보존한다.</li>
+<li>기존 P-T0가 잘못 기록되었거나 더 이른 실제 인지 사실이 증거로 확인되면 근거에 따라 정정하되, 정정 전·후 값, 사유, 증적, 정정자와 정정 시각을 남긴다.</li>
+</ul>
+<p>중복 신고의 접수 또는 새 Issue 등록만으로 동일한 보고 대상의 기존 M-T0 또는 보고 기한을 다시 시작하지 않는다. 새 Issue의 P-T0는 해당 Issue의 관련 사실을 최초로 인지한 시각으로 기록하며, Issue 생성 시각으로 대체하지 않는다. 관련 Issue가 있으면 해당 Issue의 P-T0와 보고 이력을 보존하고 새 Issue에서 참조한다. 추가 정보가 AEV/SI 가능성을 새로 드러낸 경우에는 기존 Issue P-T0와 구분하여 그 정보의 인지·GGS 전달 시각을 기록하고 Manufacturer의 M-T0 확인 및 Fast Track 기한 관리를 수행한다.</p>
+<p>Provider는 M-T0를 법적으로 확정하지 않는다. 다만 Manufacturer의 확인 지연으로 기한이 인위적으로 늦춰지지 않도록, M-T0 확인 전에는 GGS Notification Time 또는 그보다 이른 합리적 증거 시각을 Provisional M-T0로 사용해 더 이른 내부 마감시간을 관리한다. 시각은 KST(Asia/Seoul)를 기본으로 하며 초 단위 ISO 8601 확장 형식(<code>YYYY-MM-DDTHH:mm:ss+09:00</code>)을 사용한다. UTC 변환은 외부 제출·시스템 연계 등 필요한 경우에만 수행하며 상시 병기하지 않는다. 상세 기록·변환 기준은 <a href="../../docs/common/evidence-management_ko.html">증적 관리 지침</a> §4.2를 따른다.</p>
+<h1 id="5-역할과-책임">5. 역할과 책임</h1>
+<h2 id="51-manufacturerggs">5.1 Manufacturer(GGS)</h2>
+<ul>
+<li>CRA상 제조자 및 법정 보고 주체</li>
+<li>제품 영향, Severity/Priority, 위험수용, 사용자 통지 및 CRA 보고 여부의 최종 결정</li>
+<li>SRP 계정·AR·CDaC 관리 및 법정기한 내 제출</li>
+<li>제품 리콜, 서비스 중단 및 중대한 대외 발표의 최종 승인</li>
+<li>Provider 대행이 필요한 경우 명시적 서면 위임 및 사건별 승인 제공</li>
+</ul>
+<h2 id="52-providermechatro-ceo">5.2 Provider(Mechatro) CEO</h2>
+<ul>
+<li>Provider의 중대한 사업·계약·비용·자원 투입 결정 승인</li>
+<li>Mechatro 명의의 중대한 대외 발표 승인</li>
+<li>필요한 외부 전문 법률 자문 결정</li>
+</ul>
+<h2 id="53-psirt-leader--incident-manager">5.3 PSIRT Leader / Incident Manager</h2>
+<ul>
+<li>Provider 내부 사건 총괄, 우선순위 및 Working Group 소집</li>
+<li>Issue Owner 지정·대행 활성화, 산출물 품질 및 종결 승인</li>
+<li>검증자의 <code>CONDITIONAL PASS</code> 결과와 조건의 적정성 검토 및 조건부 통과 승인</li>
+<li>Manufacturer 긴급 Escalation 및 법정기한 지원상태 관리</li>
+<li>이해충돌, 개인정보, 공개범위, 계약·위임 쟁점 Escalation</li>
+</ul>
+<h2 id="54-psirt-engineer">5.4 PSIRT Engineer</h2>
+<ul>
+<li>Primary: 양춘석, 정상 운영 시 상시 Issue Owner</li>
+<li>Alternate: 서강열, Primary 부재 시 Leader가 공식 활성화한 기간에만 Acting Issue Owner</li>
+<li>접수, 기술 분석, 기록, SBOM 추적 및 보고자료 초안 작성</li>
+<li>대행 전환 시 사유·효력시각·인계·복귀 기록 유지</li>
+</ul>
+<p>활성 Issue Owner는 한 시점에 한 명만 둔다.</p>
+<h2 id="55-rd-qa-cs">5.5 R&amp;D, QA, CS</h2>
+<ul>
+<li>R&amp;D: 근본 원인 분석 지원, 수정·완화 구현, 빌드·배포 정보 제공</li>
+<li>QA: 수정 검증, 보안·기능 회귀 시험, 업데이트·복구 시험</li>
+<li>CS: GGS 연락, 통지, 문의 및 수신확인 이력 관리</li>
+</ul>
+<h2 id="56-공식-연락점">5.6 공식 연락점</h2>
+<p>Provider 공식 제품 보안 연락처는 <code>security@mechatro.co.kr</code>이다. 메일함은 PSIRT Core가 소유·운영하고 PSIRT Leader, Primary/Alternate Engineer 및 지정 CS 담당자에게 전달한다.</p>
+<h1 id="6-공통-운영-통제">6. 공통 운영 통제</h1>
+<ol>
+<li><code>1 PSIRT Issue = 1 PSIRT ID = 1 GitHub Issue = 1 Evidence Folder</code> 원칙을 적용한다.</li>
+<li>PSIRT Issue의 식별자는 <code>PSIRT-YYYY-NNNN</code> 형식의 PSIRT ID를 사용한다. 접수부터 대응·종결까지 같은 ID를 유지한다. 새 Issue의 PSIRT ID는 기존 기록과 중복되지 않게 부여하고 GitHub Issue 번호와 구분한다. 제목의 ID와 사이드바 PSIRT ID를 일치시킨다.</li>
+<li>사실, 분석적 추정 및 미확인 사항을 구분한다.</li>
+<li>수정·완화 구현과 검증 책임을 분리한다.</li>
+<li><code>Not Affected</code>, <code>Mitigated</code>, <code>Not Reportable</code> 결론에는 근거를 첨부한다.</li>
+<li>어느 단계에서든 AEV/SI 가능성이 확인되거나 합리적으로 의심되면 Leader와 Manufacturer에 즉시 통보하고 8장의 CRA Fast Track을 개시·유지한다. 법정·계약 기한 사건을 우선 처리하며 단계 완료를 기다리지 않는다.</li>
+<li>민감 원본은 제한된 Evidence Repository에 저장한다.</li>
+<li>Provider는 Manufacturer의 서면 위임과 사건별 승인 없이 Manufacturer 명의로 제출·공개하지 않는다.</li>
+<li>Provider는 Manufacturer 통보, 법정 보고 준비 또는 긴급 완화를 지연시키지 않는다.</li>
+<li>보안 업데이트·Advisory·SBOM과 제품/버전/구성요소 간 추적성을 유지한다.</li>
+<li>단계별 산출물과 증적 참조를 PSIRT Issue에 연결한다. 시각과 민감 원본의 관리는 4.12와 13장을 따른다.</li>
+<li>미확인 사항과 미완료 조치는 담당자·기한·재검토 시점을 본문 <code>Next Action</code>·<code>Next Action Due Time</code>에 기록한다. 기한 미확정은 사유와 기한 확인 조치를 남기며 임의로 정하지 않는다. 대응·보고 기한에 영향을 주는 지연은 PSIRT Leader에게 Escalation한다.</li>
+<li>Issue 변경은 지정된 권한과 승인 범위에 따라 수행하며, 기존 평가·결정·정정·통보 이력과 변경 근거를 보존한다.</li>
+<li>자동화 결과는 담당자가 근거·정확성·미확인 사항을 검토한다. 자료 수집·평가·승인·실제 반영·통보·종결의 상태와 증적을 구분하며, 자동화나 승인 대기로 긴급 통보를 지연하지 않는다.</li>
+</ol>
+<h1 id="7-psirt-7단계-운영-절차">7. PSIRT 7단계 운영 절차</h1>
+<p>1~7단계의 진행·결과·결정·승인·증적 참조는 하나의 PSIRT Issue에서 관리한다. <code>Response Records / Decisions</code>에 단계별 기록을 누적하고, 남은 조치는 <code>Next Action</code>·<code>Next Action Due Time</code>, 종결·이관 결과는 <code>Closure / Transfer Outcome</code>에 기록한다. 단계별 별도 양식 작성은 필수 조건이 아니다. 상세 기술자료·시험 원본·통지문·CRA 제출 자료는 필요할 때 별도로 작성·보관하고 해당 Issue에 연결한다. GGS 결정·실제 승인·통보·제출의 증적 요건은 그대로 적용한다.</p>
+<h2 id="71-1단계--접수분류-intake--triage">7.1 1단계 — 접수/분류 (Intake &amp; Triage)</h2>
+<h3 id="목적">목적</h3>
+<p>신고·탐지된 이슈를 접수하고 PSIRT Issue 등록 여부, 긴급도와 초기 처리방향을 정한다.</p>
+<h3 id="수행사항">수행사항</h3>
+<ul>
+<li>PSIRT Issue로 신고·탐지를 접수하고 신규 대응·중복·비대상을 분류한다(4.2).</li>
+<li>신규 대응은 같은 Issue에서 계속 관리하며 ID·Evidence Folder·활성 Issue Owner와 기본정보를 확인한다.</li>
+<li>중복은 대표 Issue와 연결하고 새 정보를 검토한다. 비대상은 근거와 이관·종결 결과를 기록한다.</li>
+<li>초기 Severity/Priority·정보등급·CRA 후보 여부를 평가하고, AEV/SI가 확인되거나 합리적으로 의심되면 Leader·GGS에 즉시 통보한다.</li>
+</ul>
+<h3 id="산출물">산출물</h3>
+<p>기록 기준: <a href="../../docs/01-intake-triage/intake-deliverables-guide_ko.html">1단계 기록 지침</a>.</p>
+<ul>
+<li>PSIRT Issue의 신고 요약·별도 사고 정황·분류/위험 근거·증적 위치에 초기 평가와 신규·중복·비대상 처리 근거를 기록한다.</li>
+<li>초기 CRA 후보·AEV/SI 평가와 실제 통보 상태는 <code>Urgent Escalation Record</code>에, 분류 결과·확인 이력은 <code>Response Records / Decisions</code>에 누적한다.</li>
+<li>남은 확인·담당자·기한은 <code>Next Action</code>·<code>Next Action Due Time</code>에서 관리한다. 후보의 제출 초안 지원은 필요 시 <a href="../../templates/README_ko.html#cra-fast-track">CRA Fast Track 서식</a>을 사용한다.</li>
+</ul>
+<h3 id="종료-기준">종료 기준</h3>
+<p>분류 결과와 처리 근거가 기록되고, 등록 건의 기본정보 또는 중복·비대상의 처리 결과가 갖춰져야 한다. CRA 후보는 즉시 통보되어야 한다.</p>
+<h2 id="72-2단계--분석-analysis">7.2 2단계 — 분석 (Analysis)</h2>
+<h3 id="목적-1">목적</h3>
+<p>취약점과 제품 보안영향을 분석해 3단계 판단에 필요한 근거를 마련한다.</p>
+<h3 id="수행사항-1">수행사항</h3>
+<ul>
+<li>재현이 필요한 경우 승인된 격리 환경에서 수행하고 결과·조건·기술증적을 기록한다. 비영향 판단에 일률적인 재현시험·링크 맵을 필수로 요구하지 않는다.</li>
+<li>정확한 제품·릴리스의 최종 설정, 소스와 공식 패치·백포트, 빌드·배포물 연결, 실행 설정·입력 경로를 해당 CVE의 영향 조건에 필요한 범위에서 대조한다. defconfig를 최종 설정으로 간주하지 않고 다른 릴리스의 과거 결론을 복사하지 않는다. 기존 증적부터 확인하며 부족·실패·충돌과 추가 확인 목적을 기록한다.</li>
+<li>SBOM·빌드·노출 조건으로 영향 제품·버전·Variant와 동일 구성요소 사용 제품을 확인한다.</li>
+<li>원인·공격 조건·보안영향·실제 악용 증거를 분석하고 Severity/Priority를 제안한다.</li>
+<li>주요 불확실성·임시 완화·근본 수정방안을 기록하고 부족한 분석을 보완한다.</li>
+</ul>
+<p>재현 실패만으로 <code>Not Affected</code>를 판단하거나 CVSS·KEV만으로 CRA 보고 여부를 결정하지 않는다. 잠정 판단이 가능하면 미확인 사항과 추가 조사계획을 명시해 3단계로 이동할 수 있다.</p>
+<h3 id="산출물-1">산출물</h3>
+<p>기록 기준: <a href="../../docs/02-analysis/analysis-deliverables-guide_ko.html">2단계 기록 지침</a>.</p>
+<ul>
+<li>제품 영향·원인·공격 조건·악용 정보·위험평가와 기술 권고를 신고 요약·분류/위험 근거에 반영하고, 분석 범위·결과·증적 참조를 <code>Response Records / Decisions</code>의 2단계 기록에 누적한다.</li>
+<li>추가 조사·담당자·기한은 <code>Next Action</code>·<code>Next Action Due Time</code>에서 관리한다.</li>
+<li>상세 분석이나 재현 증적이 필요한 경우 <a href="../../templates/02-analysis/analysis-report_ko.html">분석보고서</a>·<a href="../../templates/02-analysis/reproduction-evidence-record_ko.html">재현·기술증적 기록</a>을 참고하거나 동등한 기존 자료를 연결한다.</li>
+</ul>
+<h3 id="종료-기준-1">종료 기준</h3>
+<p>영향범위·보안영향·위험평가·주요 불확실성과 대응안이 기록되어 3단계 판단이 가능해야 한다.</p>
+<h2 id="73-3단계--판단-assessment--decision">7.3 3단계 — 판단 (Assessment &amp; Decision)</h2>
+<h3 id="목적-2">목적</h3>
+<p>제품 영향, Severity/Priority, CRA 후보 여부와 대응방향을 공식 결정한다.</p>
+<h3 id="수행사항-2">수행사항</h3>
+<ul>
+<li>Provider는 분석 근거에 따라 제품 영향·위험도·CRA 의견을 제안한다.</li>
+<li>Manufacturer는 제품·법적 판단과 대응방향을 결정한다.</li>
+<li>결정 또는 검토 중 상태와 후속조치 담당자·기한을 기록하고 결정된 후속조치로 진행한다.</li>
+</ul>
+<h3 id="판단표">판단표</h3>
+<table>
+<thead>
+<tr>
+<th>판단영역</th>
+<th>선택값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>유효성</td>
+<td>Valid / Invalid / Duplicate / Informational / Out of Scope</td>
+</tr>
+<tr>
+<td>제품 영향</td>
+<td>Affected / Not Affected / Mitigated / Under Investigation</td>
+</tr>
+<tr>
+<td>실제 악용</td>
+<td>Confirmed / Suspected / No Evidence / Unknown</td>
+</tr>
+<tr>
+<td>AEV</td>
+<td>Yes / No / Unknown</td>
+</tr>
+<tr>
+<td>Severe Incident</td>
+<td>Yes / No / Unknown</td>
+</tr>
+<tr>
+<td>Provider CRA 의견</td>
+<td>Potentially Reportable / Not Reportable / Under Review</td>
+</tr>
+<tr>
+<td>Manufacturer 최종 상태</td>
+<td>Reportable / Not Reportable / Under Review</td>
+</tr>
+</tbody>
+</table>
+<p>정보가 부족해도 AEV/SI 가능성이 합리적으로 의심되면 <code>Under Review</code>로 Fast Track을 유지한다.</p>
+<h3 id="산출물-2">산출물</h3>
+<p>기록 기준: <a href="../../docs/03-decision/decision-deliverables-guide_ko.html">3단계 기록 지침</a>.</p>
+<ul>
+<li>제품 영향·Severity/Priority·대응방향과 Provider 권고·GGS 결정·승인자·시각·근거를 <code>Response Records / Decisions</code>의 3단계 기록에 남긴다. 해당 Issue fields와 분류/위험 근거를 갱신한다.</li>
+<li>AEV/SI·CRA 판단·M-T0 확인은 <code>Urgent Escalation Record</code>에 반영한다. CRA 보고가 필요한 경우 기한·승인·제출은 <a href="../../templates/cra-fast-track/submission-tracking_ko.html">CRA 제출 추적 기록</a>에 연결한다.</li>
+</ul>
+<h3 id="종료-기준-2">종료 기준</h3>
+<p>Manufacturer 결정 또는 <code>Under Review</code> 상태와 대응방향·담당자·기한이 기록되어야 한다.</p>
+<h2 id="74-4단계--수정완화-remediation">7.4 4단계 — 수정·완화 (Remediation)</h2>
+<h3 id="목적-3">목적</h3>
+<p>취약점을 제거하거나 사용자 위험을 허용 가능한 수준으로 낮춘다.</p>
+<h3 id="수행사항-3">수행사항</h3>
+<ul>
+<li>수정·완화책을 구현하고 Patch/Backport 필요성을 검토한다.</li>
+<li>대상 제품·버전·설치경로가 명확한 업데이트 또는 적용 조건이 명확한 완화책을 준비한다.</li>
+<li>서명·무결성·안전한 배포·anti-rollback·실패 시 복구 요구를 반영한다.</li>
+<li>공급자 조치와 SBOM을 갱신하고 변경·빌드·Release 이력을 연결한다.</li>
+</ul>
+<p>근본 수정을 우선 검토한다. 대규모 비용·자원, 서비스 중단 또는 중대한 계약 영향은 실행 약정 전 CEO 승인을 받되, 긴급 완화와 분석은 먼저 수행할 수 있다.</p>
+<h3 id="산출물-3">산출물</h3>
+<p>기록 기준: <a href="../../docs/04-remediation/remediation-deliverables-guide_ko.html">4단계 기록 지침</a>.</p>
+<ul>
+<li>수정·완화 내용과 Commit·PR·빌드·Release·패키지 해시·SBOM·설치/복구 자료를 <code>Response Records / Decisions</code>의 4단계 기록에 연결한다.</li>
+<li>실제 패치·업데이트 파일과 적용 자료는 제품 저장소·제한된 증적 저장소에서 관리한다. 별도 실행·확인·원복 절차가 필요한 완화책은 <a href="../../templates/04-remediation/mitigation-procedure_ko.html">완화 절차 서식</a>을 참고한다.</li>
+</ul>
+<h3 id="종료-기준-3">종료 기준</h3>
+<p>Issue와 연결되고 검증 가능한 업데이트 또는 완화책이 준비되어야 한다.</p>
+<h2 id="75-5단계--검증-verification">7.5 5단계 — 검증 (Verification)</h2>
+<h3 id="목적-4">목적</h3>
+<p>수정이 원래 취약점을 해결하고 새로운 보안·기능 문제를 만들지 않았음을 독립적으로 입증한다.</p>
+<h3 id="수행사항-4">수행사항</h3>
+<ul>
+<li>수정·완화의 효과와 보안·기능 회귀 여부를 독립적으로 검증한다.</li>
+<li>대상 제품·버전·Variant의 업데이트 서명·무결성·설치·복구 경로를 시험한다.</li>
+<li>필요한 보안시험을 수행하고 결과·증적·잔여 위험을 기록한다.</li>
+</ul>
+<h3 id="승인기준">승인기준</h3>
+<ul>
+<li>원래 취약점이 재현되지 않거나 승인된 완화가 효과적임</li>
+<li>새로운 Critical/High 보안 문제가 없음</li>
+<li>필수 기능에 회귀 문제가 없음</li>
+<li>업데이트·복구 경로가 검증됨</li>
+<li>증적과 잔여 위험이 기록됨</li>
+</ul>
+<p>검증자는 결과를 <code>PASS</code>, <code>CONDITIONAL PASS</code>, <code>FAIL</code> 중 하나로 기록한다. <code>CONDITIONAL PASS</code>에는 미해결 조건, 잔여 위험, 후속조치별 Owner와 Due Date를 명시한다. PSIRT Leader는 검증 증적과 조건의 적정성을 검토해 조건부 통과를 승인한다. 제품의 잔여 위험 수용은 Manufacturer(GGS)가 최종 결정한다. 승인자, 결정시각, 근거와 조건을 PSIRT Issue에 연결한다.</p>
+<p><code>FAIL</code>이거나 조건부 통과 또는 잔여 위험 수용이 승인되지 않으면 4단계로 되돌아가 대응책을 보완한다.</p>
+<h3 id="산출물-4">산출물</h3>
+<p>기록 기준: <a href="../../docs/05-verification/verification-deliverables-guide_ko.html">5단계 기록 지침</a>.</p>
+<ul>
+<li>검증 범위·총괄 결과(<code>PASS / CONDITIONAL PASS / FAIL</code>)·잔여 위험·조건과 검토/승인·배포 결정의 실제 증적을 <code>Response Records / Decisions</code>의 5단계 기록에 남긴다.</li>
+<li>상세 시험 환경·절차·예상/실제 결과·원본 로그가 필요한 경우 <a href="../../templates/05-verification/test-evidence-record_ko.html">시험 증적 서식</a> 또는 기존 시험 자료를 연결한다. 시험 통과·Leader 조건부 승인·GGS 위험수용·릴리스 승인을 구분한다.</li>
+</ul>
+<h3 id="종료-기준-4">종료 기준</h3>
+<p>위 승인기준에 따른 <code>PASS</code> 또는 필요한 승인을 갖춘 <code>CONDITIONAL PASS</code>가 기록되어야 한다. 미통과 시 4단계로 돌아간다.</p>
+<h2 id="76-6단계--통지-notification">7.6 6단계 — 통지 (Notification)</h2>
+<h3 id="목적-5">목적</h3>
+<p>Manufacturer, 규제기관, 사용자, 신고자 및 공급망 관계자에게 승인된 정보를 적시에 전달한다.</p>
+<h3 id="수행사항-5">수행사항</h3>
+<ul>
+<li>Manufacturer의 SRP 제출과 후속 보고를 지원한다.</li>
+<li>영향·완화·업데이트 방법을 담은 사용자 통지자료를 준비한다.</li>
+<li>신고자·공급자와 상태 및 공개시점을 조정하고 필요한 공개 지연 결정을 기록한다.</li>
+<li>승인된 통지를 전달하고 발송·수신확인 이력을 보존한다.</li>
+</ul>
+<p>Manufacturer 명의의 대행은 서면 위임과 사건별 승인 범위에서 수행한다.</p>
+<h3 id="security-advisory-최소항목">Security Advisory 최소항목</h3>
+<p>Advisory ID, CVE/EUVD, 게시일, 영향 제품·버전, Severity, 설명, 영향, 조건, 완화, 업데이트 방법, Fixed Version, Credit, 연락처.</p>
+<h3 id="산출물-5">산출물</h3>
+<p>기록 기준: <a href="../../docs/06-notification/notification-deliverables-guide_ko.html">6단계 기록 지침</a>.</p>
+<ul>
+<li>실제 발송·게시·전달·수신확인·문의·공개 조정 이력과 승인·위임·원본 증적은 <code>Response Records / Decisions</code>의 6단계 기록에 연결한다. 긴급 최초 통보는 <code>Urgent Escalation Record</code>와 연결한다.</li>
+<li>별도 통지문이 필요한 경우 <a href="../../templates/06-notification/manufacturer-notification_ko.html">제조자 통지 초안</a>·<a href="../../templates/06-notification/customer-advisory_ko.html">사용자 보안 통지 초안</a>을 참고한다.</li>
+<li>CRA 제출 초안과 기한·승인·실제 제출본·SRP 참조·receipt는 <a href="../../templates/README_ko.html#cra-fast-track">CRA Fast Track 서식 및 제출 추적</a>에서 관리하며 Issue에 연결한다.</li>
+</ul>
+<h3 id="종료-기준-5">종료 기준</h3>
+<p>요구된 통지가 전달되고 수신확인 증적이 보존되거나, 미완료 통지의 담당자·기한이 추적되어야 한다.</p>
+<h2 id="77-7단계--종결-closure">7.7 7단계 — 종결 (Closure)</h2>
+<h3 id="목적-6">목적</h3>
+<p>대응 완료를 확인하고 사건을 감사 가능한 형태로 종료한다.</p>
+<h3 id="수행사항-6">수행사항</h3>
+<ul>
+<li>분석·수정·검증·배포·통지와 Manufacturer의 제품·보고 조치 완료를 확인한다.</li>
+<li>SBOM·위험평가·증적 색인·SHA-256 Manifest를 갱신한다.</li>
+<li>잔여 위험·위험수용 주체·증적 위치·보존기준을 기록한다.</li>
+<li>PSIRT Leader의 종결 승인을 받는다.</li>
+</ul>
+<p>종결된 Issue는 다시 열지 않는다. 이후 별도 대응이 필요한 보안 문제는 4.2의 기준에 따라 7.1의 새 Issue 등록 절차로 처리한다. 단순 중복 신고는 접수기록과 검토 결과를 기존 Issue에 연결하고 종결 상태를 유지한다.</p>
+<h3 id="산출물-6">산출물</h3>
+<p>기록 기준: <a href="../../docs/07-closure/closure-deliverables-guide_ko.html">7단계 기록 지침</a>.</p>
+<ul>
+<li>최종 분류·필수 조치 완료 근거·잔여 위험·GGS 확인·Leader 승인과 실제 종결 시각을 <code>Closure / Transfer Outcome</code>에 기록하고 7단계 이력을 <code>Response Records / Decisions</code>에 남긴다.</li>
+<li>실제 증적 색인·SHA-256 manifest·검증·보존 자료는 <a href="../../templates/07-closure/evidence-manifest-record_ko.html">증적 목록·무결성 서식</a> 또는 동등한 기존 자료로 연결한다.</li>
+<li>장기·여러 Issue의 개선을 별도로 추적해야 할 때만 <a href="../../templates/07-closure/capa-lessons-learned_ko.html">개선조치 서식</a> 또는 개선 Issue를 연결한다. 필수 대응·보고를 개선조치로 옮겨 종결 조건을 우회하지 않는다.</li>
+</ul>
+<h3 id="종료-기준-6">종료 기준</h3>
+<p>필수 조치와 기록이 완료되고 PSIRT Leader가 종결을 승인해야 한다. 미완료 필수 조치가 있으면 종결하지 않는다.</p>
+<h1 id="8-cra-article-14-fast-track">8. CRA Article 14 Fast Track</h1>
+<h2 id="81-개시조건">8.1 개시조건</h2>
+<p>다음 중 하나가 확인되거나 합리적으로 의심되면 일반 7단계와 병행한다.</p>
+<ul>
+<li>제품에 포함된 Actively Exploited Vulnerability</li>
+<li>제품 보안에 영향을 미치는 Severe Incident</li>
+</ul>
+<p>AEV와 SI는 각각 <code>Yes / No / Unknown</code>과 근거를 기록한다. PoC 존재만으로 AEV를 확정하거나 KEV 미등재·조회 실패만으로 실제 악용을 부정하지 않는다. 단순 CVE 접수에서 정확한 제품·버전·구성의 비영향이 증적으로 확인되고 검토한 접수·관련 기록에 별도 사고를 의심할 구체적 정황이 없으면 해당 접수 범위의 SI를 <code>No</code>로 평가할 수 있다. 고객 운영 환경 전체의 사고 부재 증명이나 일률적인 운영 로그 수집은 요구하지 않는다. 검토 자료·범위·기준시각·한계·재평가 조건을 기록하며 미검토 자료를 확인한 것으로 쓰지 않는다. 별도 사고 정황이 있으면 CVE 영향과 독립적으로 SI를 평가하고 핵심 정보가 부족하면 <code>Unknown</code>으로 기록한다. 단순 사고 자료 부재만으로 <code>Unknown</code>을 강제하지 않는다. SI <code>No</code>는 AEV 평가나 GGS의 최종 CRA 결정을 대체하지 않는다.</p>
+<p>어느 단계에서든 개시조건을 인지하면 Issue 생성이나 분류 완료를 기다리지 않고 PSIRT Leader와 Manufacturer(GGS)에 즉시 통보한다. 새 Issue 등록 또는 기존 Issue 연결 여부와 관계없이 Fast Track을 일반 절차와 병행한다. 심층 분석이나 수정 완료를 기다린다는 이유로 24시간 또는 72시간 통지를 지연하지 않는다.</p>
+<h2 id="82-법정기한과-provider-내부-목표">8.2 법정기한과 Provider 내부 목표</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>법정기한(Manufacturer awareness 기준)</th>
+<th>Provider 지원목표</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Early Warning</td>
+<td>지체 없이, 최대 24시간</td>
+<td>P-T0 즉시 Escalation; Provisional/M-T0+12h까지 초안</td>
+</tr>
+<tr>
+<td>AEV/SI Notification</td>
+<td>지체 없이, 최대 72시간</td>
+<td>Provisional/M-T0+48h까지 검토용 초안</td>
+</tr>
+<tr>
+<td>AEV Final Report</td>
+<td>시정·완화조치 제공 가능 후 14일 이내</td>
+<td>제공 가능시각 즉시 기록, Due Date 산출</td>
+</tr>
+<tr>
+<td>SI Final Report</td>
+<td>72시간 Incident Notification 후 1개월 이내</td>
+<td>제출시각 기준 Due Date 산출</td>
+</tr>
+</tbody>
+</table>
+<p>Provider의 초기 기술자료 목표는 P-T0+4시간 이내이다. 계약/SLA가 더 짧으면 더 짧은 기한을 적용한다.</p>
+<h2 id="83-필수-타임스탬프">8.3 필수 타임스탬프</h2>
+<ul>
+<li>P-T0, GGS Notification Time, receipt 및 M-T0/Provisional M-T0</li>
+<li>내부 Escalation, Provider Recommendation, Draft Ready</li>
+<li>Manufacturer 결정·승인, 제출자·제출시각·receipt</li>
+<li>시정·완화조치 제공 가능시각</li>
+<li>24h/72h/Final Due Date와 실제 제출시각</li>
+<li>중간보고 요청·제출시각(해당 시)</li>
+</ul>
+<p>Leader와 GGS별로 실제 통보시각·수신자·발송 증적 위치, 수신확인 시각·증적 또는 수신확인 대기 상태를 구분해 기록한다. 미통보·미수행·미확인을 구분하고 예정·자동 안내를 실제 수행으로 쓰지 않는다. 다른 접수·Issue에 기록했으면 해당 위치를 참조한다. M-T0 확인 요청과 GGS 확정 여부를 기록하며 미확정 후보는 <code>Unconfirmed</code>, Provisional M-T0·근거·내부 마감과 양춘석의 추적 조치를 남긴다. 기준시각이 미확인이면 확인 조치를 기록하며 임의로 확정하지 않는다.</p>
+<h2 id="84-사용자-통지">8.4 사용자 통지</h2>
+<p>Manufacturer는 AEV 또는 SI를 인지한 후 영향받는 사용자와 필요 시 모든 사용자에게 취약점/사고와 사용자가 적용할 수 있는 완화·시정조치를 알린다. Provider는 영향범위, 안전한 조치 및 기계판독 가능한 정보 초안을 지원한다.</p>
+<h2 id="85-구제품과-적용일">8.5 구제품과 적용일</h2>
+<p>Article 14는 2026-09-11부터 적용되며, CRA 범위 내라면 2027-12-11 이전 시장출시 제품에도 적용된다. 다만 2026-09-11 이전에 Manufacturer가 이미 인지한 active exploitation을 소급 신고하는지 여부는 최신 유럽위원회/ENISA 지침을 사건별로 확인한다.</p>
+<h1 id="9-cra-single-reporting-platformsrp-운영">9. CRA Single Reporting Platform(SRP) 운영</h1>
+<h2 id="91-기본-원칙">9.1 기본 원칙</h2>
+<ul>
+<li>Manufacturer(GGS)가 관련 CDaC를 선택해 CRA SRP로 제출한다.</li>
+<li>SRP 제출은 관련 CDaC와 ENISA에 동시에 제공되는 단일 통지 흐름이다.</li>
+<li>Provider(Mechatro)는 현재 법정 보고 주체가 아니며, 서면 위임과 사건별 승인 범위에서만 대행한다.</li>
+</ul>
+<h1 id="10-취약점-모니터링과-sbom">10. 취약점 모니터링과 SBOM</h1>
+<p>지원기간 동안 다음을 지속한다.</p>
+<ul>
+<li>CVE/EUVD, Vendor/OSS Advisory 및 신뢰 가능한 악용정보 모니터링</li>
+<li>SBOM 기반 구성요소·버전·dependency·제품 Variant 매핑</li>
+<li>공급업체 EOL/보안 업데이트 상태와 Patch 가용성 추적</li>
+<li>내부 보안시험, 고객·연구자 신고 및 위협정보 모니터링</li>
+<li>구성요소 취약점 발견 시 영향을 받는 모든 제품 조사와 Upstream 공유 검토</li>
+</ul>
+<p>SBOM은 일반적으로 사용되는 기계판독 형식으로 최소 top-level dependency를 포함하도록 관리하고, Release와 연결해 변경 이력을 보존한다.</p>
+<p>모니터링 결과는 제품·릴리스·구성요소와 기존 Issue의 범위를 대조하고 담당자가 실제 제품 영향과 대응 필요성을 검토한다. 같은 후보의 반복 탐지만으로 새 접수를 만들거나 후보가 사라졌다는 이유로 자동 종결하지 않는다. 새 정보·별도 신고의 처리는 4.2의 기준을 따른다.</p>
+<p>후보 0건·KEV 미등재·자료 수집 완료를 제품 비영향이나 취약점 부재로 해석하지 않는다. 조회 범위·기준시각·실패·누락과 판단 한계를 기록하고 필요한 확인을 담당자·기한과 연결한다. 원본 스캔 심각도는 제품 Severity/Priority와 구분한다.</p>
+<h1 id="11-보안-업데이트-및-지원기간">11. 보안 업데이트 및 지원기간</h1>
+<ul>
+<li>제품별 Product Security Plan에서 지원기간, 예상 사용기간과 근거를 관리한다.</li>
+<li>CRA 전면 적용 후 Manufacturer의 지원기간은 원칙적으로 최소 5년이며 제품 예상 사용기간이 5년 미만인 경우 그 기간에 맞출 수 있다.</li>
+<li>지원기간 중 제공한 각 보안 업데이트는 발행 후 최소 10년 또는 남은 지원기간 중 더 긴 기간 동안 이용 가능하도록 Manufacturer를 지원한다.</li>
+<li>업데이트는 가능한 경우 기능 업데이트와 분리하고, 지체 없이 안전하게 배포한다.</li>
+<li>맞춤형 제품의 기업 사용자와 별도 합의가 있는 경우를 제외하고 CRA 조건에 따라 무료 제공 여부를 Manufacturer가 확인한다.</li>
+<li>업데이트 Authenticity/Integrity, 대상 Version, 설치·복구, Advisory와 사용자 조치를 함께 제공한다.</li>
+</ul>
+<h1 id="12-cvd-정책">12. CVD 정책</h1>
+<p>Provider는 Manufacturer의 CVD 체계와 연계해 외부 연구자와 사용자가 안전하게 신고할 수 있도록 한다.</p>
+<p>최소 운영항목:</p>
+<ul>
+<li>신고 연락처와 암호화 통신방법</li>
+<li>권장 신고정보와 안전한 파일전달 방식</li>
+<li>접수 확인 및 정기 상태갱신 목표</li>
+<li>Confidentiality, 공개 조정 및 Credit 정책</li>
+<li>Safe-harbour 적용 여부와 범위</li>
+<li>중복, 비대상, 분쟁 및 조정 실패 처리</li>
+<li>Manufacturer, Provider, 제3자 공급자 간 공개 승인권</li>
+</ul>
+<p>Provider 공식 연락처는 <code>security@mechatro.co.kr</code>이며 Manufacturer(GGS)의 대외 CVD 주소와 정책 URL은 별도 확정한다.</p>
+<h1 id="13-증적-접근통제-및-보존">13. 증적, 접근통제 및 보존</h1>
+<h2 id="131-구조">13.1 구조</h2>
+<pre><code class="language-text">PSIRT-YYYY-NNNN/
+├── 01-intake/
+├── 02-analysis/
+├── 03-decision/
+├── 04-remediation/
+├── 05-verification/
+├── 06-notification/
+├── 07-closure/
+└── manifest.sha256
+</code></pre>
+<p>PSIRT Issue의 <code>Response Records / Decisions</code>는 단계가 진행될 때 기존 기록 아래에 누적한다. 같은 단계의 추가 평가도 해당 단계 아래에 시각(KST)·작성자·결과/결정·증적 링크를 남기고 정정 전후 값·사유·정정자·시각을 보존한다. 초기 분류 평가 완료를 1단계 전체 또는 7단계 전체 완료로 기록하지 않는다.</p>
+<p>평가 근거·변경 내용·실제 승인과 반영 결과를 관련 Issue에 연결하여 추적할 수 있게 보존한다. 수정안 작성이나 승인만으로 실제 반영·통보·종결이 완료된 것으로 기록하지 않는다.</p>
+<h2 id="132-metadata">13.2 Metadata</h2>
+<p>PSIRT ID, 작성자, 작성일시, Version, 승인자, 제품, Firmware/Software Version, Evidence Source 및 접근등급을 유지한다.</p>
+<h2 id="133-보호">13.3 보호</h2>
+<p>Exploit/PoC, Private Key/Credential, 개인정보, 원본 로그·dump·pcap, 미공개 Patch, 규제 제출자료는 Need-to-Know와 최소권한으로 보호한다. GitHub에는 민감 원본 대신 제한 저장위치와 해시·참조정보만 둔다.</p>
+<h2 id="134-보존">13.4 보존</h2>
+<p>PSIRT 기록은 내부 기본값으로 Issue Closure부터 최소 10년 보존하되, 제품 지원기간, 계약, 제품책임, 법적 보존 또는 Legal Hold가 더 길면 더 긴 기간을 적용한다. 파기 전 참조관계와 Hold를 확인하고 대상·승인자·일자·방법을 기록한다.</p>
+<h1 id="14-kpi-및-정기검토">14. KPI 및 정기검토</h1>
+<p>관리 가능한 지표:</p>
+<ul>
+<li>접수/유효 취약점 건수, 평균 Triage·분석·수정시간</li>
+<li>P0/P1 및 Aging Vulnerability 건수</li>
+<li>Provider-to-Manufacturer SLA 준수율</li>
+<li>24h/72h/Final Report 지원 및 Manufacturer 제출 준수율</li>
+<li>보안 업데이트 배포시간, 재발률, 검증 실패율</li>
+<li>SBOM 매핑률, 증적 색인 및 Manifest 완료율</li>
+</ul>
+<p>KPI를 위해 Severity를 낮추거나 미완료 사건을 종결하지 않는다.</p>
+<p>본 절차서는 최소 연 1회, CRA/ENISA 지침 변경, 중대사건, 조직·제품·개발절차 변경 또는 감사 지적 후 검토한다.</p>
+<hr />
+<h1 id="15-연계-문서와-서식">15. 연계 문서와 서식</h1>
+<p>운영 절차서에는 의사결정 기준과 단계별 최소 통제만 둔다. 세부 행동지침은 아래 문서를 따르며, 상세 기술·증적·통지·CRA 자료가 필요한 경우에만 보조 서식을 참고한다.</p>
+<table>
+<thead>
+<tr>
+<th>용도</th>
+<th>참조 문서 또는 서식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>단계별 세부 활동과 RACI</td>
+<td><code>docs/README_ko.md</code>, <code>docs/common/roles-and-raci_ko.md</code></td>
+</tr>
+<tr>
+<td>역할별 실행 방법</td>
+<td><code>docs/common/role-based-action-guide_ko.md</code></td>
+</tr>
+<tr>
+<td>분류와 우선순위</td>
+<td><code>docs/common/classification-policy_ko.md</code></td>
+</tr>
+<tr>
+<td>접수·초기 분류 실행 기준</td>
+<td><code>docs/01-intake-triage/intake-deliverables-guide_ko.md</code></td>
+</tr>
+<tr>
+<td>CRA 판단·기한·SRP 제출</td>
+<td><code>docs/cra-fast-track/cra-reporting_ko.md</code>, <code>templates/cra-fast-track/</code></td>
+</tr>
+<tr>
+<td>상세 자료·통지·CRA 보조 서식</td>
+<td><code>templates/README_ko.md</code></td>
+</tr>
+<tr>
+<td>증적 구조·접근·보존</td>
+<td><code>docs/common/evidence-management_ko.md</code>, <code>docs/common/retention-policy_ko.md</code></td>
+</tr>
+</tbody>
+</table>
+<p>연계 문서가 본 절차와 충돌하면 본 절차를 우선하며, 법령 또는 최신 공식 지침이 변경된 경우 해당 요구사항을 우선 적용하고 본 절차를 개정한다.</p>
+<hr />
+<h1 id="부록-a--문서-개정이력">부록 A — 문서 개정이력</h1>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Date</th>
+<th>Description</th>
+<th>Author</th>
+<th>Approver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5 개정 검토</td>
+<td>2026-11-27</td>
+<td>PSIRT Issue의 1~7단계 기록, 제품 영향·AEV/SI 평가, 자동화 검토·변경 권한·증적 보존 원칙 및 중복 양식 정리 반영</td>
+<td>Provider(Mechatro) PSIRT</td>
+<td>[승인 필요]</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>2026-10-01</td>
+<td>자문 반영: 중복 부록을 연계 문서로 분리하고, PSIRT Case·PoC 용어와 7단계 최소 Exit Criteria를 명확화</td>
+<td>Provider(Mechatro) PSIRT</td>
+<td>[승인 필요]</td>
+</tr>
+</tbody>
+</table>
+<h1 id="부록-b--출처와-검토-기준일">부록 B — 출처와 검토 기준일</h1>
+<p>본 문서는 2026-10-01 현재 다음 공식 자료를 기준으로 작성했다.</p>
+<ol>
+<li>Regulation (EU) 2024/2847, Article 13, 14, 16, 69, 71, Annex I Part II, Annex II 및 Annex VII.</li>
+<li>ENISA, CRA Single Reporting Platform(SRP) 안내.</li>
+<li>ENISA, CRA SRP Frequently Asked Questions(2026-09-17 갱신본 확인).</li>
+</ol>
+<p>규정·지침은 변경될 수 있으므로 사건별 제출 직전에 최신본을 다시 확인한다.</p>
+<p>운영 기준은 2026-11-20~2026-11-27(KST)의 접수·평가·기록 관리 변경을 검토하여 반영했다. 이번 문서 검토는 개별 사건의 실제 통보·승인·제출 수행 확인이나 법령 최신성 재검증을 의미하지 않는다. 공식 자료의 검토 기준일은 위와 같으며, 시행일·승인은 확정하지 않았다.</p>
+</article><footer>Mechatro PSIRT · 공개 문서 열람본 <a href="../../files/docs/common/PSIRT-Operating-Procedure-v0.5_ko.md" download>원본 다운로드</a><p>이 사이트는 문서의 게시 시점 사본입니다. 내부 승인·검토 상태는 각 문서의 표기를 따릅니다.</p></footer></main><aside class="toc"><div>이 문서의 내용</div><a class="h2" href="#승인">승인</a><a class="h2" href="#배포-및-미확정-운영정보">배포 및 미확정 운영정보</a><a class="h2" href="#21-대상">2.1 대상</a><a class="h2" href="#22-제외-및-전환">2.2 제외 및 전환</a><a class="h2" href="#41-vulnerability">4.1 Vulnerability</a><a class="h2" href="#42-psirt-issue">4.2 PSIRT Issue</a><a class="h2" href="#43-proof-of-conceptpoc">4.3 Proof of Concept(PoC)</a><a class="h2" href="#44-actively-exploited-vulnerabilityaev">4.4 Actively Exploited Vulnerability(AEV)</a><a class="h2" href="#45-severe-incidentsi">4.5 Severe Incident(SI)</a><a class="h2" href="#46-coordinated-vulnerability-disclosurecvd">4.6 Coordinated Vulnerability Disclosure(CVD)</a><a class="h2" href="#47-regression-test회귀-시험">4.7 Regression Test(회귀 시험)</a><a class="h2" href="#48-single-reporting-platformsrp">4.8 Single Reporting Platform(SRP)</a><a class="h2" href="#49-csirt-designated-as-coordinatorcdac">4.9 CSIRT Designated as Coordinator(CDaC)</a><a class="h2" href="#410-european-union-agency-for-cybersecurityenisa">4.10 European Union Agency for Cybersecurity(ENISA)</a><a class="h2" href="#411-service-level-agreementsla">4.11 Service Level Agreement(SLA)</a><a class="h2" href="#412-awareness와-기준시각">4.12 Awareness와 기준시각</a><a class="h2" href="#51-manufacturerggs">5.1 Manufacturer(GGS)</a><a class="h2" href="#52-providermechatro-ceo">5.2 Provider(Mechatro) CEO</a><a class="h2" href="#53-psirt-leader--incident-manager">5.3 PSIRT Leader / Incident Manager</a><a class="h2" href="#54-psirt-engineer">5.4 PSIRT Engineer</a><a class="h2" href="#55-rd-qa-cs">5.5 R&amp;D, QA, CS</a><a class="h2" href="#56-공식-연락점">5.6 공식 연락점</a><a class="h2" href="#71-1단계--접수분류-intake--triage">7.1 1단계 — 접수/분류 (Intake &amp; Triage)</a><a class="h3" href="#목적">목적</a><a class="h3" href="#수행사항">수행사항</a><a class="h3" href="#산출물">산출물</a><a class="h3" href="#종료-기준">종료 기준</a><a class="h2" href="#72-2단계--분석-analysis">7.2 2단계 — 분석 (Analysis)</a><a class="h3" href="#목적-1">목적</a><a class="h3" href="#수행사항-1">수행사항</a><a class="h3" href="#산출물-1">산출물</a><a class="h3" href="#종료-기준-1">종료 기준</a><a class="h2" href="#73-3단계--판단-assessment--decision">7.3 3단계 — 판단 (Assessment &amp; Decision)</a><a class="h3" href="#목적-2">목적</a><a class="h3" href="#수행사항-2">수행사항</a><a class="h3" href="#판단표">판단표</a><a class="h3" href="#산출물-2">산출물</a><a class="h3" href="#종료-기준-2">종료 기준</a><a class="h2" href="#74-4단계--수정완화-remediation">7.4 4단계 — 수정·완화 (Remediation)</a><a class="h3" href="#목적-3">목적</a><a class="h3" href="#수행사항-3">수행사항</a><a class="h3" href="#산출물-3">산출물</a><a class="h3" href="#종료-기준-3">종료 기준</a><a class="h2" href="#75-5단계--검증-verification">7.5 5단계 — 검증 (Verification)</a><a class="h3" href="#목적-4">목적</a><a class="h3" href="#수행사항-4">수행사항</a><a class="h3" href="#승인기준">승인기준</a><a class="h3" href="#산출물-4">산출물</a><a class="h3" href="#종료-기준-4">종료 기준</a><a class="h2" href="#76-6단계--통지-notification">7.6 6단계 — 통지 (Notification)</a><a class="h3" href="#목적-5">목적</a><a class="h3" href="#수행사항-5">수행사항</a><a class="h3" href="#security-advisory-최소항목">Security Advisory 최소항목</a><a class="h3" href="#산출물-5">산출물</a><a class="h3" href="#종료-기준-5">종료 기준</a><a class="h2" href="#77-7단계--종결-closure">7.7 7단계 — 종결 (Closure)</a><a class="h3" href="#목적-6">목적</a><a class="h3" href="#수행사항-6">수행사항</a><a class="h3" href="#산출물-6">산출물</a><a class="h3" href="#종료-기준-6">종료 기준</a><a class="h2" href="#81-개시조건">8.1 개시조건</a><a class="h2" href="#82-법정기한과-provider-내부-목표">8.2 법정기한과 Provider 내부 목표</a><a class="h2" href="#83-필수-타임스탬프">8.3 필수 타임스탬프</a><a class="h2" href="#84-사용자-통지">8.4 사용자 통지</a><a class="h2" href="#85-구제품과-적용일">8.5 구제품과 적용일</a><a class="h2" href="#91-기본-원칙">9.1 기본 원칙</a><a class="h2" href="#131-구조">13.1 구조</a><a class="h2" href="#132-metadata">13.2 Metadata</a><a class="h2" href="#133-보호">13.3 보호</a><a class="h2" href="#134-보존">13.4 보존</a></aside></div>
+<script type="application/json" id="site-base">"../../"</script></body></html>

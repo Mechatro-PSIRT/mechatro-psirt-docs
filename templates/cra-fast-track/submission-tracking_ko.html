@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CRA Submission Tracking — CRA 제출 추적 기록 · Mechatro PSIRT</title><link rel="stylesheet" href="../../style.css"><script src="../../app.js" defer></script></head>
+<body><a class="skip" href="#content">본문으로 이동</a><header><a class="brand" href="../../index.html"><b>M</b> Mechatro <strong>PSIRT</strong></a><span class="header-label">문서 라이브러리</span><button id="menu" aria-expanded="false" aria-controls="navigation">문서 목록</button></header>
+<div class="layout"><aside id="navigation"><label for="search">문서 검색</label><input id="search" type="search" placeholder="제목 또는 내용 검색" autocomplete="off"><div id="results" aria-live="polite"></div><nav><details open><summary>소개</summary><a  href="../../README.html">Mechatro PSIRT</a><a  href="../../README_ko.html">Mechatro PSIRT</a></details><details open><summary>공통 정책과 운영</summary><a  href="../../docs/common/PSIRT-Operating-Procedure-v0.5_ko.html">PSIRT 운영 절차서</a><a  href="../../docs/common/PSIRT-RACI-Explanation_ko.html">PSIRT RACI 설명 자료</a><a  href="../../docs/common/classification-policy_ko.html">PSIRT 분류 정책</a><a  href="../../docs/common/evidence-management_ko.html">PSIRT 증적 관리</a><a  href="../../docs/common/psirt-policy_ko.html">PSIRT 정책</a><a  href="../../docs/common/retention-policy_ko.html">PSIRT 보존 정책</a><a  href="../../docs/common/role-based-action-guide_ko.html">PSIRT 역할별 단계별 행동 지침</a><a  href="../../docs/common/roles-and-raci_ko.html">PSIRT Roles and RACI</a></details><details open><summary>단계별 수행 지침</summary><a  href="../../docs/01-intake-triage/README_ko.html">1단계 — 접수·분류</a><a  href="../../docs/01-intake-triage/intake-deliverables-guide_ko.html">1단계 기록 지침 — 접수·분류</a><a  href="../../docs/02-analysis/README_ko.html">2단계 — 분석</a><a  href="../../docs/02-analysis/analysis-deliverables-guide_ko.html">2단계 기록 지침 — 분석</a><a  href="../../docs/03-decision/README_ko.html">3단계 — 판단</a><a  href="../../docs/03-decision/decision-deliverables-guide_ko.html">3단계 기록 지침 — 판단</a><a  href="../../docs/04-remediation/README_ko.html">4단계 — 수정·완화</a><a  href="../../docs/04-remediation/remediation-deliverables-guide_ko.html">4단계 기록 지침 — 수정·완화</a><a  href="../../docs/05-verification/README_ko.html">5단계 — 검증</a><a  href="../../docs/05-verification/verification-deliverables-guide_ko.html">5단계 기록 지침 — 검증</a><a  href="../../docs/06-notification/README_ko.html">6단계 — 통지</a><a  href="../../docs/06-notification/notification-deliverables-guide_ko.html">6단계 기록 지침 — 통지</a><a  href="../../docs/07-closure/README_ko.html">7단계 — 종결</a><a  href="../../docs/07-closure/closure-deliverables-guide_ko.html">7단계 기록 지침 — 종결</a><a  href="../../docs/README_ko.html">PSIRT 단계별 문서 안내</a></details><details open><summary>CRA Fast Track</summary><a  href="../../docs/cra-fast-track/README_ko.html">CRA Fast Track — CRA 보고 지원</a><a  href="../../docs/cra-fast-track/cra-reporting_ko.html">CRA Reporting Procedure — CRA 보고 지침</a></details><details open><summary>서식</summary><a  href="../../templates/02-analysis/analysis-report_ko.html">Vulnerability Analysis Report — 취약점 분석보고서</a><a  href="../../templates/02-analysis/reproduction-evidence-record_ko.html">재현절차 및 기술증적 기록</a><a  href="../../templates/04-remediation/mitigation-procedure_ko.html">문서화된 완화책 — 적용·확인·원복 절차</a><a  href="../../templates/05-verification/test-evidence-record_ko.html">Test Evidence — 시험 증적 기록</a><a  href="../../templates/06-notification/customer-advisory_ko.html">Security Advisory — 사용자 보안 통지 초안</a><a  href="../../templates/06-notification/manufacturer-notification_ko.html">Manufacturer Notification — 제조자 통지</a><a  href="../../templates/07-closure/capa-lessons-learned_ko.html">CAPA / Lessons Learned Action — 개선조치 기록</a><a  href="../../templates/07-closure/evidence-manifest-record_ko.html">Evidence Manifest — 증적 목록·무결성 기록</a><a  href="../../templates/README_ko.html">PSIRT 보조 자료·제출 서식 안내</a><a  href="../../templates/cra-fast-track/72h-notification_ko.html">CRA 72시간 취약점·사고 통지 서식</a><a  href="../../templates/cra-fast-track/actively-exploited-vulnerability-final-report_ko.html">CRA 적극 악용 취약점 최종보고 서식</a><a  href="../../templates/cra-fast-track/early-warning_ko.html">CRA Early Warning Template — CRA 초기 경보 서식</a><a  href="../../templates/cra-fast-track/severe-incident-final-report_ko.html">CRA 중대 사고 최종보고 서식</a><a aria-current=page href="../../templates/cra-fast-track/submission-tracking_ko.html">CRA Submission Tracking — CRA 제출 추적 기록</a></details><details><summary>첨부 자료</summary><a href="../../docs/common/PSIRT-7-Step-Flowchart-v0.5_ko.pptx">PSIRT-7-Step-Flowchart-v0.5_ko.pptx</a><a href="../../docs/common/PSIRT-7-Step-v0.5_ko.drawio">PSIRT-7-Step-v0.5_ko.drawio</a><a href="../../docs/common/psirt-organization-chart.png">psirt-organization-chart.png</a></details></nav></aside>
+<main id="content"><div class="breadcrumb">PSIRT / 서식</div><article><h1 id="cra-submission-tracking--cra-제출-추적-기록">CRA Submission Tracking — CRA 제출 추적 기록</h1>
+<blockquote>
+<p>이 서식은 CRA 후보를 인지한 시점부터 PSIRT Issue 또는 접수기록에서 보고의 기한, 승인, 제출 및 접수 증적을 수동으로 추적할 때 사용합니다. Issue 생성이나 분류·분석·수정 완료를 기다리지 않습니다. 민감한 제출 내용이나 인증정보는 GitHub에 복사하지 말고 제한된 Evidence Repository 위치만 참조하십시오. Mechatro의 준비·권고와 GGS의 최종 결정·승인·제출 책임을 구분합니다.</p>
+<p>상위 기준: <a href="../../docs/common/PSIRT-Operating-Procedure-v0.5_ko.html">PSIRT 운영 절차서 v0.5</a> §4.12, §8 및 §9. 시각·증적 관리는 <a href="../../docs/common/evidence-management_ko.html">증적 관리 지침</a>을 따릅니다. 충돌 시 운영 절차서를 우선합니다.</p>
+</blockquote>
+<p>&lt;!-- CRA-SUBMISSION-TRACKING --&gt;</p>
+<h2 id="작성-및-상태-관리-원칙">작성 및 상태 관리 원칙</h2>
+<ul>
+<li>시각은 KST를 기본으로 기록하고 <code>2026-10-08T09:00:00+09:00</code>처럼 초 단위 ISO 8601 확장 형식으로 기록합니다. UTC 변환은 필요한 경우에만 수행합니다.</li>
+<li>선택 항목은 실제 상태 하나만 남깁니다. 미확인·해당 없음은 상태와 사유를 기록하고 후속 확인의 담당자·기한을 지정합니다.</li>
+<li><code>Report Type</code>은 보고 유형이며 GGS의 보고 여부 결정과 구분합니다. <code>Under Review</code>는 기한 연장이나 추적 중단을 의미하지 않습니다. AEV/SI 가능성이 합리적으로 의심되면 CRA Fast Track을 유지합니다.</li>
+<li><code>Both</code>이면 AEV와 SI의 기준시각·기한·승인·제출·receipt를 독립적으로 추적합니다. Early Warning과 72-Hour Notification의 기록 블록을 유형별로 작성하고, 최종보고는 아래 분리된 두 블록을 사용합니다. 같은 제출이 두 유형을 포함해도 해당 제출본·승인·receipt가 각각의 보고 범위를 충족하는지 확인하여 서로 연결합니다.</li>
+<li><code>Status</code>는 <code>Not Started / Drafting / Awaiting Approval / Submitted / Not Required</code> 중 하나를 기록합니다. <code>Submitted</code>는 실제 제출 후에만 사용하고 제출자·제출시각·제출본을 연결합니다. receipt가 아직 없으면 수신확인 대기 상태와 후속 담당자·기한을 남기며, 증적 확인까지 완료로 처리하지 않습니다.</li>
+<li><code>Not Required</code>에는 GGS의 결정자·결정시각·판단 근거·승인 기록을 연결합니다. Mechatro가 단독으로 보고 불필요를 확정하지 않습니다.</li>
+<li>담당자는 기록된 상태만으로 제출 완료를 판단하지 않고 실제 제출본·GGS 승인·제출 권한·receipt를 확인합니다.</li>
+</ul>
+<h2 id="control">Control</h2>
+<ul>
+<li>PSIRT ID / PSIRT Issue: <code>PSIRT-YYYY-NNNN</code> / 링크 (등록 전에는 Pending과 접수기록을 참조)</li>
+<li>Related PSIRT ID / Issue: <code>PSIRT-YYYY-NNNN</code> / 링크 (기존 Intake 기록은 원래 ID·링크 참조)</li>
+<li>Related Issue / Reporting History Reference:</li>
+<li>Report Type: <code>Actively Exploited Vulnerability / Severe Incident / Both / Under Review</code></li>
+<li>Provider(Mechatro) Recommendation / Time (KST) / Evidence:</li>
+<li>Manufacturer(GGS) Decision: <code>Reportable / Not Reportable / Under Review</code></li>
+<li>Manufacturer(GGS) Decision Owner / Decision Time (KST) / Rationale Reference:</li>
+<li>Tracking Owner / Alternate Contact:</li>
+<li>Planned Submitter: <code>Manufacturer(GGS) Direct / Provider(Mechatro) Under Written Delegation / Pending</code></li>
+<li>Written Delegation Reference / Scope / Validity (if applicable):</li>
+<li>Restricted Evidence Location / Access Classification:</li>
+<li>Last Updated (KST) / Updated By:</li>
+</ul>
+<h2 id="awareness-and-internal-targets">Awareness and Internal Targets</h2>
+<ul>
+<li>Issue P-T0 (KST) / Evidence Reference:</li>
+<li>Related Intake P-T0 (KST) / Intake Reference:</li>
+<li>GGS Notification Time (KST) / Recipient / Receipt Reference or Pending Follow-up:</li>
+<li>Internal Escalation Time (KST) / Recipient / Evidence:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>보고 유형</th>
+<th>GGS가 확정한 M-T0 (KST) / 확정자·근거</th>
+<th>Provisional M-T0 (KST) / 근거</th>
+<th>현재 내부 계산 기준 / 선택 근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AEV</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>SI</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>M-T0는 GGS가 확정·기록하며 Mechatro가 임의로 확정하지 않습니다. 미확정이면 <code>Unconfirmed</code>와 확인 요청·담당자·기한을 기록합니다. 확인 전에는 GGS 통보시각 또는 더 이른 합리적 증거 시각을 Provisional M-T0로 사용하여 보수적인 내부 마감을 관리합니다. M-T0 확정·정정 후 기한을 재확인하고 이전 값과 변경 근거를 보존합니다.</p>
+<table>
+<thead>
+<tr>
+<th>지원 항목</th>
+<th>운영 절차서 목표</th>
+<th>적용 목표시각 (KST) / 계산 근거</th>
+<th>실제 완료시각 (KST) / 증적</th>
+<th>담당자·미완료 후속조치</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>초기 기술자료 전달</td>
+<td>P-T0 + 4시간 이내</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>AEV Early Warning 초안</td>
+<td>Provisional/M-T0 + 12시간 이내</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>SI Early Warning 초안</td>
+<td>Provisional/M-T0 + 12시간 이내</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>AEV 72시간 통지 초안</td>
+<td>Provisional/M-T0 + 48시간 이내</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>SI 72시간 통지 초안</td>
+<td>Provisional/M-T0 + 48시간 이내</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Applicable Contract / SLA Reference / Shorter Target:</li>
+<li>GGS Response Pending / Next Escalation Owner and Time (KST):</li>
+</ul>
+<p>더 짧은 계약/SLA 목표가 있으면 그 기한을 적용합니다. 내부 지원 목표·임시 마감은 GGS의 법정기한과 구분합니다. 지체 없이 보고하는 원칙을 유지하며 최대시간까지 기다리지 않습니다. 중복 신고 접수나 새 Issue 등록만으로 동일 보고 대상의 기존 M-T0 또는 보고 기한을 다시 시작하지 않습니다. Issue P-T0는 Issue 생성시각이나 이후 중복 접수시각으로 덮어쓰지 않습니다.</p>
+<h2 id="early-warning">Early Warning</h2>
+<p><code>Both</code>이면 아래 블록을 AEV와 SI 각각 작성합니다.</p>
+<ul>
+<li>Report Type: <code>Actively Exploited Vulnerability / Severe Incident</code></li>
+<li>Confirmed M-T0 (KST) / Evidence Reference:</li>
+<li>Statutory Due Time (confirmed M-T0 + 24h, KST) / Calculation Reference:</li>
+<li>Internal Due Time (Provisional/M-T0 + 24h or Earlier Target, KST) / Basis:</li>
+<li>Draft Ready Time (KST) / Prepared By / Draft Version and Restricted Location:</li>
+<li>Manufacturer(GGS) Approver / Approval Time (KST) / Approved Version and Scope / Evidence:</li>
+<li>Actual Submitter / Submission Authority / Issue-Specific Delegation Approval (if applicable):</li>
+<li>Submission Time (KST) / Actual Submission Copy Location and Version:</li>
+<li>Status: <code>Not Started / Drafting / Awaiting Approval / Submitted / Not Required</code></li>
+<li>Not Required Decision Owner / Time (KST) / Rationale and Approval Reference (if applicable):</li>
+<li>SRP Issue / Submission Reference:</li>
+<li>Receipt / Acknowledgement Time (KST) / Evidence or GGS Storage Reference:</li>
+<li>Pending Receipt / Follow-up Owner / Due Time (KST):</li>
+<li>Delay / Missed Target / Escalation Reference:</li>
+</ul>
+<h2 id="72-hour-notification">72-Hour Notification</h2>
+<p><code>Both</code>이면 아래 블록을 AEV와 SI 각각 작성합니다.</p>
+<ul>
+<li>Report Type: <code>Actively Exploited Vulnerability / Severe Incident</code></li>
+<li>Related Early Warning Reference:</li>
+<li>Confirmed M-T0 (KST) / Evidence Reference:</li>
+<li>Statutory Due Time (confirmed M-T0 + 72h, KST) / Calculation Reference:</li>
+<li>Internal Due Time (Provisional/M-T0 + 72h or Earlier Target, KST) / Basis:</li>
+<li>Draft Ready Time (KST) / Prepared By / Draft Version and Restricted Location:</li>
+<li>Manufacturer(GGS) Approver / Approval Time (KST) / Approved Version and Scope / Evidence:</li>
+<li>Actual Submitter / Submission Authority / Issue-Specific Delegation Approval (if applicable):</li>
+<li>Submission Time (KST) / Actual Submission Copy Location and Version:</li>
+<li>Status: <code>Not Started / Drafting / Awaiting Approval / Submitted / Not Required</code></li>
+<li>Not Required Decision Owner / Time (KST) / Rationale and Approval Reference (if applicable):</li>
+<li>SRP Issue / Submission Reference:</li>
+<li>Receipt / Acknowledgement Time (KST) / Evidence or GGS Storage Reference:</li>
+<li>Pending Receipt / Follow-up Owner / Due Time (KST):</li>
+<li>Delay / Missed Target / Escalation Reference:</li>
+</ul>
+<h2 id="intermediate-reports">Intermediate Reports</h2>
+<p>요청별로 한 행씩 기록하고, 내용 변경이나 추가 제출은 이력으로 남깁니다.</p>
+<table>
+<thead>
+<tr>
+<th>Report Type / Requested By</th>
+<th>Request Time (KST) / Scope</th>
+<th>Due Time (KST) / Owner</th>
+<th>GGS Approver / Approval Time (KST) / Version and Scope Reference</th>
+<th>Actual Submitter / Authority / Submission Time (KST)</th>
+<th>Submission Copy / SRP Reference / Receipt Time (KST) and Evidence</th>
+<th>Status / Pending Action and Due</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="final-report">Final Report</h2>
+<h3 id="actively-exploited-vulnerability">Actively Exploited Vulnerability</h3>
+<ul>
+<li>Corrective or Mitigating Measure Available Time (KST) / Evidence:</li>
+<li>Due Time (Measure Available + 14 days, KST) / Calculation Reference:</li>
+<li>Internal Submission Target (KST) / Contract or SLA Reference:</li>
+<li>Draft Ready Time (KST) / Prepared By / Draft Version and Restricted Location:</li>
+<li>Manufacturer(GGS) Approver / Approval Time (KST) / Approved Version and Scope / Evidence:</li>
+<li>Actual Submitter / Submission Authority / Issue-Specific Delegation Approval (if applicable):</li>
+<li>Submission Time (KST) / Actual Submission Copy Location and Version:</li>
+<li>Status: <code>Not Started / Drafting / Awaiting Approval / Submitted / Not Required</code></li>
+<li>Not Required Decision Owner / Time (KST) / Rationale and Approval Reference (if applicable):</li>
+<li>SRP Issue / Submission Reference:</li>
+<li>Receipt / Acknowledgement Time (KST) / Evidence or GGS Storage Reference:</li>
+<li>Pending Trigger or Receipt / Follow-up Owner / Due Time (KST):</li>
+<li>Delay / Missed Target / Escalation Reference:</li>
+</ul>
+<h3 id="severe-incident">Severe Incident</h3>
+<ul>
+<li>72-Hour Incident Notification Submission Time (KST) / Actual Submission Reference:</li>
+<li>Due Time (Incident Notification Submitted + 1 calendar month, KST) / Calculation Reference:</li>
+<li>Internal Submission Target (KST) / Contract or SLA Reference:</li>
+<li>Draft Ready Time (KST) / Prepared By / Draft Version and Restricted Location:</li>
+<li>Manufacturer(GGS) Approver / Approval Time (KST) / Approved Version and Scope / Evidence:</li>
+<li>Actual Submitter / Submission Authority / Issue-Specific Delegation Approval (if applicable):</li>
+<li>Submission Time (KST) / Actual Submission Copy Location and Version:</li>
+<li>Status: <code>Not Started / Drafting / Awaiting Approval / Submitted / Not Required</code></li>
+<li>Not Required Decision Owner / Time (KST) / Rationale and Approval Reference (if applicable):</li>
+<li>SRP Issue / Submission Reference:</li>
+<li>Receipt / Acknowledgement Time (KST) / Evidence or GGS Storage Reference:</li>
+<li>Pending Trigger or Receipt / Follow-up Owner / Due Time (KST):</li>
+<li>Delay / Missed Target / Escalation Reference:</li>
+</ul>
+<p>SI 최종보고의 1개월은 30일로 대체하지 않고 달력상 1개월로 계산합니다. AEV의 조치 제공 가능시각과 SI의 실제 72시간 사고 통지 제출시각은 서로 대체하지 않습니다. 기산시각이 미확정이면 임의 값을 사실로 입력하지 않고 확인 담당자·기한을 지정합니다.</p>
+<h2 id="current-escalation">Current Escalation</h2>
+<ul>
+<li>Report Type / Submission Stage:</li>
+<li>Blocking Issue / Deadline Impact:</li>
+<li>Next Action:</li>
+<li>Owner:</li>
+<li>Due / Next Review Time (KST):</li>
+<li>Escalation Time (KST) / Recipient / Evidence:</li>
+<li>Receipt Confirmation or Pending Follow-up:</li>
+</ul>
+<p>GGS 응답 또는 승인이 지연되어도 통보·자료 준비·반복 Escalation을 계속하고 전달 증적을 남깁니다. Mechatro CEO의 조건부 사업 승인이 GGS 통보·법정 보고 준비·긴급 완화를 지연시키지 않도록 합니다. GGS 명의의 제출 대행은 유효한 서면 위임과 사건별 승인 범위에서 수행합니다.</p>
+<h2 id="completion-check">Completion Check</h2>
+<ul>
+<li>[ ] AEV/SI 각각의 기준시각과 근거를 확인하고 법정기한·내부 마감을 구분했다.</li>
+<li>[ ] 요구된 제출을 지체 없이 수행했으며 적용 기한 준수 여부와 지연·Escalation 이력을 기록했다.</li>
+<li>[ ] 보고별 GGS 승인자·승인시각·승인 대상 버전·범위를 확인했다.</li>
+<li>[ ] 실제 제출자·제출 권한 및 해당 시 유효한 서면 위임·사건별 승인을 확인했다.</li>
+<li>[ ] 실제 제출본·SRP 참조·receipt를 보존하거나 GGS 보관 위치와 확인 기록을 연결했다.</li>
+<li>[ ] 각 최종보고의 기산시각·기한·상태·제출 증적을 독립적으로 확인했다.</li>
+<li>[ ] <code>Not Required</code>는 GGS 결정자·시각·근거·승인 기록으로 확인했다.</li>
+<li>[ ] 미완료 중간보고·수신확인·후속조치의 담당자·기한·재검토 시점을 기록했다.</li>
+</ul>
+<p>이 체크리스트는 제출 추적 확인용이며, Issue 종결 승인이나 미완료 필수 조치의 완료를 대신하지 않습니다.</p>
+<h2 id="change-history">Change History</h2>
+<p>기준시각·기한·보고 유형·결정·상태 또는 제출 증적을 정정하면 변경 전·후 값, 사유, 근거, 변경자와 변경시각을 보존합니다. 기존 기록을 지워 이력을 제거하지 않습니다.</p>
+<table>
+<thead>
+<tr>
+<th>Changed At (KST) / Changed By</th>
+<th>Report Type / Stage / Field</th>
+<th>Before / After</th>
+<th>Reason / Evidence</th>
+<th>Deadline Impact / GGS Confirmation / Follow-up</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</article><footer>Mechatro PSIRT · 공개 문서 열람본 <a href="../../files/templates/cra-fast-track/submission-tracking_ko.md" download>원본 다운로드</a><p>이 사이트는 문서의 게시 시점 사본입니다. 내부 승인·검토 상태는 각 문서의 표기를 따릅니다.</p></footer></main><aside class="toc"><div>이 문서의 내용</div><a class="h2" href="#작성-및-상태-관리-원칙">작성 및 상태 관리 원칙</a><a class="h2" href="#control">Control</a><a class="h2" href="#awareness-and-internal-targets">Awareness and Internal Targets</a><a class="h2" href="#early-warning">Early Warning</a><a class="h2" href="#72-hour-notification">72-Hour Notification</a><a class="h2" href="#intermediate-reports">Intermediate Reports</a><a class="h2" href="#final-report">Final Report</a><a class="h3" href="#actively-exploited-vulnerability">Actively Exploited Vulnerability</a><a class="h3" href="#severe-incident">Severe Incident</a><a class="h2" href="#current-escalation">Current Escalation</a><a class="h2" href="#completion-check">Completion Check</a><a class="h2" href="#change-history">Change History</a></aside></div>
+<script type="application/json" id="site-base">"../../"</script></body></html>
